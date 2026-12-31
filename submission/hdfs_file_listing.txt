@@ -1,0 +1,12 @@
+HDFS file listing from the Hadoop run
+
+/user/khalil/dataco/raw/DataCoSupplyChainDataset.csv  95,910,149 bytes  6 blocks  HEALTHY
+/user/khalil/dataco/curated/  Parquet 14,839,170 bytes; CSV 111,003,441 bytes
+/user/khalil/dataco/models/  regression, logistic regression and random forest models
+/user/khalil/dataco/streaming/input/  20 streaming CSV files
+
+Folders:
+/user/khalil/dataco/raw
+/user/khalil/dataco/curated
+/user/khalil/dataco/models
+/user/khalil/dataco/streaming/input

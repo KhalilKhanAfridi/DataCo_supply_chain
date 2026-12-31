@@ -1,0 +1,43 @@
+{
+  "spark_version": "3.5.7",
+  "application_id": "local-1798395097780",
+  "raw_rows": 180519,
+  "raw_columns": 53,
+  "cleaned_columns": 55,
+  "data_quality": {
+    "missing_order_id": 0,
+    "missing_region": 0,
+    "invalid_quantity": 0,
+    "invalid_unit_price": 0,
+    "discount_out_of_range": 0,
+    "negative_sales": 0,
+    "invalid_late_flag": 0,
+    "missing_category": 0,
+    "shipping_before_order": 0,
+    "extreme_profit_abs_gt_10000": 0
+  },
+  "regression": {
+    "rmse": 1.2666966191439613,
+    "mae": 0.9849715348527959,
+    "r2": 0.39235809490652707
+  },
+  "classification": {
+    "logistic_regression": {
+      "accuracy": 0.6949336147991778,
+      "f1": 0.6887170212178739,
+      "fit_seconds": 16.2
+    },
+    "random_forest": {
+      "accuracy": 0.6889339481139937,
+      "f1": 0.6867193056366439,
+      "fit_seconds": 26.1
+    }
+  },
+  "hdfs_clean_parquet": "hdfs://localhost:9000/user/khalil/dataco/curated/orders_clean_parquet",
+  "hdfs_clean_csv": "hdfs://localhost:9000/user/khalil/dataco/curated/orders_clean_csv",
+  "models": [
+    "hdfs://localhost:9000/user/khalil/dataco/models/shipping_days_linear_regression",
+    "hdfs://localhost:9000/user/khalil/dataco/models/late_risk_logistic_regression",
+    "hdfs://localhost:9000/user/khalil/dataco/models/late_risk_random_forest"
+  ]
+}

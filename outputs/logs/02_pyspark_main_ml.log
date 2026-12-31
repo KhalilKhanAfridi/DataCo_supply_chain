@@ -1,0 +1,434 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/27 17:58:24 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/27 17:58:31 WARN FileStreamSink: Assume no metadata directory. Error while looking for metadata directory in the path: hdfs://localhost:9000/user/khalil/dataco/raw/DataCoSupplyChainDataset.csv.
+org.apache.hadoop.ipc.RpcException: RPC response exceeds maximum data length
+	at org.apache.hadoop.ipc.Client$IpcStreams.readResponse(Client.java:1936)
+	at org.apache.hadoop.ipc.Client$Connection.receiveRpcResponse(Client.java:1238)
+	at org.apache.hadoop.ipc.Client$Connection.run(Client.java:1134)
+Spark version: 3.5.7
+Spark master: local[2]
+Application ID: local-1798394306497
+Reading raw CSV from HDFS: hdfs://localhost:9000/user/khalil/dataco/raw/DataCoSupplyChainDataset.csv
+Traceback (most recent call last):
+  File "/home/hatch/workspace/your_files/dataco-portfolio-project/DataCo_Supply_Chain_Portfolio_Project/src/run_hadoop_pyspark_portfolio.py", line 407, in <module>
+    main_phase()
+  File "/home/hatch/workspace/your_files/dataco-portfolio-project/DataCo_Supply_Chain_Portfolio_Project/src/run_hadoop_pyspark_portfolio.py", line 127, in main_phase
+    .option("encoding", "ISO-8859-1").csv(RAW))
+                                      ^^^^^^^^
+  File "/home/hatch/workspace/.tools/dataco-runtime/spark-home/python/pyspark/sql/readwriter.py", line 740, in csv
+    return self._df(self._jreader.csv(self._spark._sc._jvm.PythonUtils.toSeq(path)))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/.tools/dataco-runtime/spark-home/python/lib/py4j-0.10.9.7-src.zip/py4j/java_gateway.py", line 1322, in __call__
+  File "/home/hatch/workspace/.tools/dataco-runtime/spark-home/python/pyspark/errors/exceptions/captured.py", line 179, in deco
+    return f(*a, **kw)
+           ^^^^^^^^^^^
+  File "/home/hatch/workspace/.tools/dataco-runtime/spark-home/python/lib/py4j-0.10.9.7-src.zip/py4j/protocol.py", line 326, in get_return_value
+py4j.protocol.Py4JJavaError: An error occurred while calling o42.csv.
+: org.apache.hadoop.ipc.RpcException: RPC response exceeds maximum data length
+	at org.apache.hadoop.ipc.Client$IpcStreams.readResponse(Client.java:1936)
+	at org.apache.hadoop.ipc.Client$Connection.receiveRpcResponse(Client.java:1238)
+	at org.apache.hadoop.ipc.Client$Connection.run(Client.java:1134)
+
+=== RERUN AFTER IPC/BLOCKSIZE FIX ===
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/27 17:59:47 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/27 17:59:53 WARN FileStreamSink: Assume no metadata directory. Error while looking for metadata directory in the path: hdfs://localhost:9000/user/khalil/dataco/raw/DataCoSupplyChainDataset.csv.
+org.apache.hadoop.ipc.RpcException: RPC response exceeds maximum data length
+	at org.apache.hadoop.ipc.Client$IpcStreams.readResponse(Client.java:1936)
+	at org.apache.hadoop.ipc.Client$Connection.receiveRpcResponse(Client.java:1238)
+	at org.apache.hadoop.ipc.Client$Connection.run(Client.java:1134)
+Spark version: 3.5.7
+Spark master: local[2]
+Application ID: local-1798394389247
+Reading raw CSV from HDFS: hdfs://localhost:9000/user/khalil/dataco/raw/DataCoSupplyChainDataset.csv
+Traceback (most recent call last):
+  File "/home/hatch/workspace/your_files/dataco-portfolio-project/DataCo_Supply_Chain_Portfolio_Project/src/run_hadoop_pyspark_portfolio.py", line 408, in <module>
+    main_phase()
+  File "/home/hatch/workspace/your_files/dataco-portfolio-project/DataCo_Supply_Chain_Portfolio_Project/src/run_hadoop_pyspark_portfolio.py", line 128, in main_phase
+    .option("encoding", "ISO-8859-1").csv(RAW))
+                                      ^^^^^^^^
+  File "/home/hatch/workspace/.tools/dataco-runtime/spark-home/python/pyspark/sql/readwriter.py", line 740, in csv
+    return self._df(self._jreader.csv(self._spark._sc._jvm.PythonUtils.toSeq(path)))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/.tools/dataco-runtime/spark-home/python/lib/py4j-0.10.9.7-src.zip/py4j/java_gateway.py", line 1322, in __call__
+  File "/home/hatch/workspace/.tools/dataco-runtime/spark-home/python/pyspark/errors/exceptions/captured.py", line 179, in deco
+    return f(*a, **kw)
+           ^^^^^^^^^^^
+  File "/home/hatch/workspace/.tools/dataco-runtime/spark-home/python/lib/py4j-0.10.9.7-src.zip/py4j/protocol.py", line 326, in get_return_value
+py4j.protocol.Py4JJavaError: An error occurred while calling o44.csv.
+: org.apache.hadoop.ipc.RpcException: RPC response exceeds maximum data length
+	at org.apache.hadoop.ipc.Client$IpcStreams.readResponse(Client.java:1936)
+	at org.apache.hadoop.ipc.Client$Connection.receiveRpcResponse(Client.java:1238)
+	at org.apache.hadoop.ipc.Client$Connection.run(Client.java:1134)
+
+=== RERUN WITH SPARK-WITHOUT-HADOOP + HADOOP 3.4.1 CLASSPATH + IPv4 FIX ===
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+[Stage 0:>                                                          (0 + 1) / 1]                                                                                [Stage 1:>                                                          (0 + 2) / 8][Stage 1:=======>                                                   (1 + 2) / 8][Stage 1:==============>                                            (2 + 2) / 8][Stage 1:=============================>                             (4 + 2) / 8][Stage 1:====================================>                      (5 + 2) / 8][Stage 1:============================================>              (6 + 2) / 8]                                                                                [Stage 2:==============>                                            (2 + 2) / 8][Stage 2:=============================>                             (4 + 2) / 8][Stage 2:============================================>              (6 + 2) / 8]                                                                                Spark version: 3.5.7
+Spark master: local[2]
+Application ID: local-1798395097780
+Reading raw CSV from HDFS: hdfs://localhost:9000/user/khalil/dataco/raw/DataCoSupplyChainDataset.csv
+Raw rows: 180519
+Raw columns: 53
+Raw column names: ['Type', 'Days for shipping (real)', 'Days for shipment (scheduled)', 'Benefit per order', 'Sales per customer', 'Delivery Status', 'Late_delivery_risk', 'Category Id', 'Category Name', 'Customer City', 'Customer Country', 'Customer Email', 'Customer Fname', 'Customer Id', 'Customer Lname', 'Customer Password', 'Customer Segment', 'Customer State', 'Customer Street', 'Customer Zipcode', 'Department Id', 'Department Name', 'Latitude', 'Longitude', 'Market', 'Order City', 'Order Country', 'Order Customer Id', 'order date (DateOrders)', 'Order Id', 'Order Item Cardprod Id', 'Order Item Discount', 'Order Item Discount Rate', 'Order Item Id', 'Order Item Product Price', 'Order Item Profit Ratio', 'Order Item Quantity', 'Sales', 'Order Item Total', 'Order Profit Per Order', 'Order Region', 'Order State', 'Order Status', 'Order Zipcode', 'Product Card Id', 'Product Category Id', 'Product Description', 'Product Image', 'Product Name', 'Product Price', 'Product Status', 'shipping date (DateOrders)', 'Shipping Mode']
+root
+ |-- Type: string (nullable = true)
+ |-- Days for shipping (real): integer (nullable = true)
+ |-- Days for shipment (scheduled): integer (nullable = true)
+ |-- Benefit per order: double (nullable = true)
+ |-- Sales per customer: double (nullable = true)
+ |-- Delivery Status: string (nullable = true)
+ |-- Late_delivery_risk: integer (nullable = true)
+ |-- Category Id: integer (nullable = true)
+ |-- Category Name: string (nullable = true)
+ |-- Customer City: string (nullable = true)
+ |-- Customer Country: string (nullable = true)
+ |-- Customer Email: string (nullable = true)
+ |-- Customer Fname: string (nullable = true)
+ |-- Customer Id: integer (nullable = true)
+ |-- Customer Lname: string (nullable = true)
+ |-- Customer Password: string (nullable = true)
+ |-- Customer Segment: string (nullable = true)
+ |-- Customer State: string (nullable = true)
+ |-- Customer Street: string (nullable = true)
+ |-- Customer Zipcode: integer (nullable = true)
+ |-- Department Id: integer (nullable = true)
+ |-- Department Name: string (nullable = true)
+ |-- Latitude: double (nullable = true)
+ |-- Longitude: double (nullable = true)
+ |-- Market: string (nullable = true)
+ |-- Order City: string (nullable = true)
+ |-- Order Country: string (nullable = true)
+ |-- Order Customer Id: integer (nullable = true)
+ |-- order date (DateOrders): string (nullable = true)
+ |-- Order Id: integer (nullable = true)
+ |-- Order Item Cardprod Id: integer (nullable = true)
+ |-- Order Item Discount: double (nullable = true)
+ |-- Order Item Discount Rate: double (nullable = true)
+ |-- Order Item Id: integer (nullable = true)
+ |-- Order Item Product Price: double (nullable = true)
+ |-- Order Item Profit Ratio: double (nullable = true)
+ |-- Order Item Quantity: integer (nullable = true)
+ |-- Sales: double (nullable = true)
+ |-- Order Item Total: double (nullable = true)
+ |-- Order Profit Per Order: double (nullable = true)
+ |-- Order Region: string (nullable = true)
+ |-- Order State: string (nullable = true)
+ |-- Order Status: string (nullable = true)
+ |-- Order Zipcode: integer (nullable = true)
+ |-- Product Card Id: integer (nullable = true)
+ |-- Product Category Id: integer (nullable = true)
+ |-- Product Description: string (nullable = true)
+ |-- Product Image: string (nullable = true)
+ |-- Product Name: string (nullable = true)
+ |-- Product Price: double (nullable = true)
+ |-- Product Status: integer (nullable = true)
+ |-- shipping date (DateOrders): string (nullable = true)
+ |-- Shipping Mode: string (nullable = true)
+
+
+=== Raw sample (selected columns) ===
+18:11:54.078 [Thread-3] WARN  org.apache.spark.sql.catalyst.util.SparkStringUtils - Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+[Stage 6:>                                                          (0 + 2) / 8][Stage 6:=======>                                                   (1 + 2) / 8][Stage 6:==============>                                            (2 + 2) / 8][Stage 6:======================>                                    (3 + 2) / 8][Stage 6:=============================>                             (4 + 2) / 8][Stage 6:====================================>                      (5 + 2) / 8][Stage 6:============================================>              (6 + 2) / 8][Stage 6:===================================================>       (7 + 1) / 8]                                                                                +--------+-----------------------+------------+--------------+--------------+-------------------+------------------------+------+------------------+
+|Order Id|order date (DateOrders)|Market      |Order Region  |Category Name |Order Item Quantity|Order Item Product Price|Sales |Late_delivery_risk|
++--------+-----------------------+------------+--------------+--------------+-------------------+------------------------+------+------------------+
+|77202   |1/31/2018 22:56        |Pacific Asia|Southeast Asia|Sporting Goods|1                  |327.75                  |327.75|0                 |
+|75939   |1/13/2018 12:27        |Pacific Asia|South Asia    |Sporting Goods|1                  |327.75                  |327.75|1                 |
+|75938   |1/13/2018 12:06        |Pacific Asia|South Asia    |Sporting Goods|1                  |327.75                  |327.75|0                 |
+|75937   |1/13/2018 11:45        |Pacific Asia|Oceania       |Sporting Goods|1                  |327.75                  |327.75|0                 |
+|75936   |1/13/2018 11:24        |Pacific Asia|Oceania       |Sporting Goods|1                  |327.75                  |327.75|0                 |
++--------+-----------------------+------------+--------------+--------------+-------------------+------------------------+------+------------------+
+only showing top 5 rows
+
+Cleaned rows: 180519
+Cleaned columns: 55
+Personal columns present after cleaning: []
+
+=== Cleaned sample ===
+[Stage 14:>                                                         (0 + 2) / 8][Stage 14:==============>                                           (2 + 2) / 8][Stage 14:=============================>                            (4 + 2) / 8][Stage 14:===========================================>              (6 + 2) / 8][Stage 14:==================================================>       (7 + 1) / 8][Stage 16:>                                                         (0 + 2) / 8][Stage 16:==============>                                           (2 + 2) / 8][Stage 16:=============================>                            (4 + 2) / 8][Stage 16:===========================================>              (6 + 2) / 8]                                                                                +--------+-------------------+------------+--------------+--------------+-------------------+------------------------+------------------+------------------------+------------------+-----------------------+----------------------------------------------------------+
+|Order Id|order_date         |Market      |Order Region  |Category Name |Order Item Quantity|Order Item Product Price|derived_unit_cost |Days for shipping (real)|Late_delivery_risk|simulated_review_rating|simulated_review_comment                                  |
++--------+-------------------+------------+--------------+--------------+-------------------+------------------------+------------------+------------------------+------------------+-----------------------+----------------------------------------------------------+
+|77202   |2018-01-31 22:56:00|Pacific Asia|Southeast Asia|Sporting Goods|1                  |327.75                  |223.39001459999997|3                       |0                 |3                      |Delivery was acceptable but tracking could be better.     |
+|75939   |2018-01-13 12:27:00|Pacific Asia|South Asia    |Sporting Goods|1                  |327.75                  |560.4499817000001 |5                       |1                 |1                      |Delivery was late and I am not satisfied with the service.|
+|75938   |2018-01-13 12:06:00|Pacific Asia|South Asia    |Sporting Goods|1                  |327.75                  |557.5             |4                       |0                 |4                      |Delivery was on time and the product quality was good.    |
+|75937   |2018-01-13 11:45:00|Pacific Asia|Oceania       |Sporting Goods|1                  |327.75                  |281.94999699      |3                       |0                 |5                      |Good service, packaging was safe and delivery was smooth. |
+|75936   |2018-01-13 11:24:00|Pacific Asia|Oceania       |Sporting Goods|1                  |327.75                  |164.0399933       |2                       |0                 |4                      |I am satisfied with the order and the delivery experience.|
++--------+-------------------+------------+--------------+--------------+-------------------+------------------------+------------------+------------------------+------------------+-----------------------+----------------------------------------------------------+
+only showing top 5 rows
+
+
+=== Missing values in key columns ===
++--------+----------+------+------------+-------------+-------------------+------------------------+-----+------------------------+------------------+
+|Order Id|order_date|Market|Order Region|Category Name|Order Item Quantity|Order Item Product Price|Sales|Days for shipping (real)|Late_delivery_risk|
++--------+----------+------+------------+-------------+-------------------+------------------------+-----+------------------------+------------------+
+|0       |0         |0     |0           |0            |0                  |0                       |0    |0                       |0                 |
++--------+----------+------+------------+-------------+-------------------+------------------------+-----+------------------------+------------------+
+
+Duplicate full rows: 0
+Duplicate Order Item Id rows: 0
+Late orders: 98977
+Orders with quantity > 1: 81385
+Standard Class orders: 107752
+
+=== Sales/profit/late-rate by Market ===
++------------+------+-------------+----------+---------+-----------------+
+|Market      |orders|sales        |profit    |late_rate|avg_shipping_days|
++------------+------+-------------+----------+---------+-----------------+
+|Europe      |50252 |1.08723968E7 |1169442.96|0.5521   |3.488            |
+|LATAM       |51594 |1.027761284E7|1123321.61|0.5436   |3.509            |
+|Pacific Asia|41260 |8273743.74   |857753.44 |0.5505   |3.501            |
+|USCA        |25799 |5066528.71   |564313.78 |0.548    |3.485            |
+|Africa      |11614 |2294452.93   |252071.18 |0.5459   |3.511            |
++------------+------+-------------+----------+---------+-----------------+
+
+
+=== Top regions by sales ===
++---------------+------+----------+---------+
+|Order Region   |orders|sales     |late_rate|
++---------------+------+----------+---------+
+|Western Europe |27109 |5894380.77|0.5585   |
+|Central America|28341 |5665712.1 |0.5475   |
+|South America  |14935 |2960881.41|0.5431   |
+|Northern Europe|9792  |2155830.65|0.5404   |
+|Southern Europe|9431  |2047918.82|0.5438   |
+|Oceania        |10148 |2016654.2 |0.5402   |
+|Southeast Asia |9539  |1932495.57|0.5553   |
+|Caribbean      |8318  |1651019.33|0.5308   |
+|West of USA    |7993  |1571415.96|0.5396   |
+|South Asia     |7731  |1553680.92|0.5627   |
++---------------+------+----------+---------+
+only showing top 10 rows
+
+
+=== Year trend ===
++----------+------+-------------+----------+---------+
+|order_year|orders|sales        |profit    |late_rate|
++----------+------+-------------+----------+---------+
+|2015      |62650 |1.234083143E7|1318856.9 |0.5486   |
+|2016      |62550 |1.230381732E7|1310119.07|0.5507   |
+|2017      |53196 |1.180843614E7|1304085.11|0.5445   |
+|2018      |2123  |331650.12    |33841.89  |0.5629   |
++----------+------+-------------+----------+---------+
+
+
+=== Spark SQL: category x shipping mode ===
+[Stage 44:===========================================>              (6 + 2) / 8]                                                                                +--------------------+--------------+------+-----------------+---------+
+|Category Name       |Shipping Mode |orders|avg_shipping_days|late_rate|
++--------------------+--------------+------+-----------------+---------+
+|Shop By Sport       |Second Class  |2157  |4.035            |0.7738   |
+|Electronics         |Standard Class|1882  |4.016            |0.3969   |
+|Cleats              |Standard Class|14637 |4.011            |0.3822   |
+|Accessories         |Standard Class|1042  |4.006            |0.3954   |
+|Camping & Hiking    |Standard Class|8266  |4.003            |0.3853   |
+|Cleats              |Second Class  |4816  |4.0              |0.7708   |
+|Indoor/Outdoor Games|Standard Class|11534 |3.998            |0.3825   |
+|Fishing             |Second Class  |3314  |3.996            |0.7731   |
+|Cardio Equipment    |Standard Class|7497  |3.995            |0.3802   |
+|Men's Footwear      |Standard Class|13288 |3.991            |0.3771   |
+|Water Sports        |Standard Class|9177  |3.99             |0.3774   |
+|Women's Apparel     |Standard Class|12526 |3.989            |0.3775   |
+|Indoor/Outdoor Games|Second Class  |3750  |3.989            |0.7653   |
+|Shop By Sport       |Standard Class|6504  |3.988            |0.379    |
+|Fishing             |Standard Class|10428 |3.987            |0.3806   |
++--------------------+--------------+------+-----------------+---------+
+only showing top 15 rows
+
+
+=== Window rank: regions inside each market ===
+[Stage 47:===========================================>              (6 + 2) / 8]                                                                                +------------+---------------+------------------+------------------+--------------+--------------------+
+|Market      |Order Region   |sales             |late_rate         |rank_in_market|dense_rank_in_market|
++------------+---------------+------------------+------------------+--------------+--------------------+
+|Africa      |West Africa    |727951.1942320076 |0.5284090909090909|1             |1                   |
+|Africa      |North Africa   |634752.2225879744 |0.5451732673267327|2             |2                   |
+|Africa      |East Africa    |376234.89748400234|0.5593952483801296|3             |3                   |
+|Africa      |Central Africa |327263.01639366004|0.5796064400715564|4             |4                   |
+|Africa      |Southern Africa|228251.59450551987|0.533275713050994 |5             |5                   |
+|Europe      |Western Europe |5894380.765107562 |0.5584861116234461|1             |1                   |
+|Europe      |Northern Europe|2155830.6485881493|0.5404411764705882|2             |2                   |
+|Europe      |Southern Europe|2047918.8168842783|0.5438447672569187|3             |3                   |
+|Europe      |Eastern Europe |774266.565074985  |0.5566326530612244|4             |4                   |
+|LATAM       |Central America|5665712.101055968 |0.5475459581525   |1             |1                   |
+|LATAM       |South America  |2960881.407628405 |0.5430867090726481|2             |2                   |
+|LATAM       |Caribbean      |1651019.3322579076|0.5307766289973551|3             |3                   |
+|Pacific Asia|Oceania        |2016654.1995616239|0.5402049664958612|1             |1                   |
+|Pacific Asia|Southeast Asia |1932495.5668394035|0.5552992976202956|2             |2                   |
+|Pacific Asia|South Asia     |1553680.9201964785|0.5626697710516104|3             |3                   |
+|Pacific Asia|Eastern Asia   |1486401.338173966 |0.5432692307692307|4             |4                   |
+|Pacific Asia|West Asia      |1174671.7836489123|0.5528374105508405|5             |5                   |
+|Pacific Asia|Central Asia   |109839.93219668997|0.5533453887884268|6             |6                   |
+|USCA        |West of USA    |1571415.961382794 |0.5395971475040661|1             |1                   |
+|USCA        |East of USA    |1371111.9870170213|0.5566160520607375|2             |2                   |
+|USCA        |US Center      |1151355.773328399 |0.5524036011550875|3             |3                   |
+|USCA        |South of  USA  |785783.9456603352 |0.557725587144623 |4             |4                   |
+|USCA        |Canada         |186861.04357376994|0.4880083420229406|5             |5                   |
++------------+---------------+------------------+------------------+--------------+--------------------+
+
+Product lookup rows: 118
+Customer lookup rows: 20652
+Joined rows: 180519
+Unmatched product rows (left anti): 0
+Unmatched customer rows (left anti): 0
+
+=== Join sample ===
+[Stage 80:====>             (2 + 2) / 8][Stage 81:>                 (0 + 0) / 8][Stage 80:===============>  (7 + 1) / 8][Stage 81:>                 (0 + 1) / 8][Stage 81:=======>                                                  (1 + 2) / 8][Stage 81:====================================>                     (5 + 2) / 8][Stage 81:==================================================>       (7 + 1) / 8]                                                                                [Stage 117:>                                                        (0 + 2) / 8][Stage 117:==============>                                          (2 + 2) / 8][Stage 117:============================>                            (4 + 2) / 8][Stage 117:===================================>                     (5 + 2) / 8][Stage 117:==========================================>              (6 + 2) / 8][Stage 117:=================================================>       (7 + 1) / 8]                                                                                [Stage 118:>                                                        (0 + 2) / 8][Stage 118:==============>                                          (2 + 2) / 8][Stage 118:============================>                            (4 + 2) / 8][Stage 118:===================================>                     (5 + 2) / 8][Stage 118:==========================================>              (6 + 2) / 8][Stage 118:=================================================>       (7 + 1) / 8]                                                                                [Stage 124:============================>                            (4 + 2) / 8]                                                                                [Stage 127:==============>                                          (2 + 2) / 8][Stage 127:============================>                            (4 + 2) / 8][Stage 127:==========================================>              (6 + 2) / 8]                                                                                [Stage 130:==========================================>              (6 + 2) / 8]                                                                                [Stage 133:====>            (2 + 2) / 8][Stage 134:>                (0 + 0) / 8][Stage 133:========>        (4 + 2) / 8][Stage 134:>                (0 + 0) / 8][Stage 133:============>    (6 + 2) / 8][Stage 134:>                (0 + 0) / 8][Stage 135:============>    (6 + 2) / 8][Stage 136:>                (0 + 0) / 8][Stage 136:===================================>                     (5 + 2) / 8]                                                                                [Stage 171:>                (0 + 2) / 8][Stage 172:>                (0 + 0) / 8][Stage 171:====>            (2 + 2) / 8][Stage 172:>                (0 + 0) / 8][Stage 171:======>          (3 + 2) / 8][Stage 172:>                (0 + 0) / 8][Stage 171:========>        (4 + 2) / 8][Stage 172:>                (0 + 0) / 8][Stage 171:============>    (6 + 2) / 8][Stage 172:>                (0 + 0) / 8][Stage 172:>                                                        (0 + 2) / 8][Stage 172:==============>                                          (2 + 2) / 8][Stage 172:========>        (4 + 2) / 8][Stage 174:>                (0 + 0) / 1][Stage 172:============>    (6 + 2) / 8][Stage 174:>                (0 + 0) / 1]                                                                                [Stage 177:>                                                        (0 + 2) / 8][Stage 177:====>            (2 + 2) / 8][Stage 179:>                (0 + 0) / 8][Stage 177:========>        (4 + 2) / 8][Stage 179:>                (0 + 0) / 8][Stage 177:==========>      (5 + 2) / 8][Stage 179:>                (0 + 0) / 8][Stage 177:==============>  (7 + 1) / 8][Stage 179:>                (0 + 1) / 8][Stage 179:=======>                                                 (1 + 1) / 8]                                                                                [Stage 179:=====================>                                   (3 + 2) / 8][Stage 179:===================================>                     (5 + 2) / 8][Stage 179:==========================================>              (6 + 2) / 8]                                                                                [Stage 181:>                                                        (0 + 2) / 8][Stage 181:==============>                                          (2 + 2) / 8][Stage 181:============================>                            (4 + 2) / 8][Stage 181:==========================================>              (6 + 2) / 8]                                                                                [Stage 183:>                                                        (0 + 2) / 8][Stage 183:==============>                                          (2 + 2) / 8][Stage 183:============================>                            (4 + 2) / 8][Stage 183:==========================================>              (6 + 2) / 8]                                                                                [Stage 187:========>        (4 + 2) / 8][Stage 190:>                (0 + 0) / 1][Stage 187:============>    (6 + 2) / 8][Stage 190:>                (0 + 0) / 1]                                                                                [Stage 215:==========================================>              (6 + 2) / 8]                                                                                [Stage 223:============================>                            (4 + 2) / 8][Stage 223:==============>  (7 + 1) / 8][Stage 225:>                (0 + 1) / 8]                                                                                [Stage 228:========>        (4 + 2) / 8][Stage 230:>                (0 + 0) / 8]                                                                                [Stage 233:=====================>                                   (3 + 2) / 8][Stage 233:===================================>                     (5 + 2) / 8][Stage 233:=================================================>       (7 + 1) / 8][Stage 234:=================================================>       (7 + 1) / 8]                                                                                [Stage 238:==========================================>              (6 + 2) / 8]                                                                                [Stage 244:======>          (3 + 2) / 8][Stage 245:>                (0 + 0) / 8][Stage 244:============>    (6 + 2) / 8][Stage 245:>                (0 + 0) / 8]                                                                                [Stage 282:============================>                            (4 + 2) / 8][Stage 282:==============>  (7 + 1) / 8][Stage 283:>                (0 + 1) / 8][Stage 283:==============>                                          (2 + 2) / 8][Stage 283:===================================>                     (5 + 2) / 8]                                                                                [Stage 290:>                                                        (0 + 2) / 8]                                                                                [Stage 290:==========================================>              (6 + 2) / 8]                                                                                [Stage 292:============================>                            (4 + 2) / 8]                                                                                [Stage 294:==========================================>              (6 + 2) / 8][Stage 294:=================================================>       (7 + 1) / 8]                                                                                [Stage 296:==============>                                          (2 + 2) / 8][Stage 296:============================>                            (4 + 2) / 8][Stage 296:==========================================>              (6 + 2) / 8][Stage 296:=================================================>       (7 + 1) / 8]                                                                                [Stage 339:>                                                        (0 + 2) / 8][Stage 339:============================>                            (4 + 2) / 8]                                                                                [Stage 344:============>    (6 + 2) / 8][Stage 346:>                (0 + 0) / 8][Stage 346:=======>                                                 (1 + 1) / 8]                                                                                [Stage 350:===================================>                     (5 + 2) / 8]                                                                                [Stage 356:========>        (4 + 2) / 8][Stage 357:>                (0 + 0) / 8][Stage 356:============>    (6 + 2) / 8][Stage 357:>                (0 + 0) / 8][Stage 357:============================>                            (4 + 2) / 8]                                                                                [Stage 394:==============>                                          (2 + 2) / 8][Stage 394:==========================================>              (6 + 2) / 8]                                                                                [Stage 402:=======>                                                 (1 + 1) / 8]                                                                                [Stage 406:==========================================>              (6 + 2) / 8]                                                                                [Stage 408:============================>                            (4 + 2) / 8][Stage 408:==============>  (7 + 1) / 8][Stage 409:>                (0 + 1) / 8]                                                                                [Stage 450:=====================>                                   (3 + 2) / 8][Stage 450:==========>      (5 + 2) / 8][Stage 451:>                (0 + 0) / 8][Stage 451:>                                                        (0 + 2) / 8][Stage 451:============================>                            (4 + 2) / 8][Stage 451:==========================================>              (6 + 2) / 8]                                                                                [Stage 458:>                                                        (0 + 2) / 8]                                                                                [Stage 458:=================================================>       (7 + 1) / 8]                                                                                [Stage 468:========>        (4 + 3) / 8][Stage 469:>                (0 + 0) / 8][Stage 468:============>    (6 + 2) / 8][Stage 469:>                (0 + 0) / 8]                                                                                [Stage 506:=================================================>       (7 + 1) / 8][Stage 507:==============>                                          (2 + 2) / 8][Stage 507:==========================================>              (6 + 2) / 8]                                                                                [Stage 512:============>    (6 + 2) / 8][Stage 514:>                (0 + 0) / 8][Stage 514:>                                                        (0 + 2) / 8]                                                                                [Stage 514:==========================================>              (6 + 2) / 8]                                                                                [Stage 516:==========================================>              (6 + 2) / 8]                                                                                [Stage 518:===================================>                     (5 + 2) / 8][Stage 518:==========================================>              (6 + 2) / 8]                                                                                [Stage 520:==========================================>              (6 + 2) / 8]                                                                                [Stage 566:============================>                            (4 + 2) / 8]                                                                                [Stage 570:=================================================>       (7 + 1) / 8]                                                                                [Stage 574:============================>                            (4 + 2) / 8][Stage 576:>                                                        (0 + 2) / 8]                                                                                [Stage 580:============>    (6 + 2) / 8][Stage 581:>                (0 + 0) / 8]                                                                                [Stage 619:=====================>                                   (3 + 2) / 8][Stage 619:==========================================>              (6 + 2) / 8]                                                                                [Stage 624:==============>  (7 + 1) / 8][Stage 626:>                (0 + 1) / 8]                                                                                [Stage 626:==========================================>              (6 + 2) / 8]                                                                                [Stage 630:==========================================>              (6 + 2) / 8]                                                                                [Stage 632:============================>                            (4 + 2) / 8]                                                                                [Stage 677:============================>                            (4 + 2) / 8][Stage 677:==========================================>              (6 + 2) / 8][Stage 678:=======>                                                 (1 + 2) / 8][Stage 678:============================>                            (4 + 2) / 8][Stage 678:=================================================>       (7 + 1) / 8]                                                                                [Stage 682:============>    (6 + 2) / 8][Stage 684:>                (0 + 0) / 8]                                                                                [Stage 684:=================================================>       (7 + 1) / 8]                                                                                [Stage 686:==============>                                          (2 + 2) / 8]                                                                                [Stage 701:==========================================>              (6 + 2) / 8]                                                                                [Stage 704:==========================================>              (6 + 2) / 8]                                                                                [Stage 710:==============>                                          (2 + 2) / 8][Stage 710:============================>                            (4 + 2) / 8][Stage 710:==========================================>              (6 + 2) / 8]                                                                                [Stage 713:==============>                                          (2 + 2) / 8][Stage 713:============================>                            (4 + 2) / 8][Stage 713:==========================================>              (6 + 2) / 8]                                                                                [Stage 715:==============>                                          (2 + 2) / 8][Stage 715:============================>                            (4 + 2) / 8][Stage 715:==========================================>              (6 + 2) / 8]                                                                                [Stage 717:==============>                                          (2 + 2) / 8][Stage 717:============================>                            (4 + 2) / 8][Stage 717:==========================================>              (6 + 2) / 8]                                                                                +--------+---------------+-------------------+-----------+--------------+------+
+|Order Id|Product Card Id|lookup_product_name|Customer Id|lookup_segment|Sales |
++--------+---------------+-------------------+-----------+--------------+------+
+|77202   |1360           |Smart watch        |20755      |Consumer      |327.75|
+|75939   |1360           |Smart watch        |19492      |Consumer      |327.75|
+|75938   |1360           |Smart watch        |19491      |Consumer      |327.75|
+|75937   |1360           |Smart watch        |19490      |Home Office   |327.75|
+|75936   |1360           |Smart watch        |19489      |Corporate     |327.75|
++--------+---------------+-------------------+-----------+--------------+------+
+only showing top 5 rows
+
+
+=== Data-quality rules ===
+missing_order_id 0
+missing_region 0
+invalid_quantity 0
+invalid_unit_price 0
+discount_out_of_range 0
+negative_sales 0
+invalid_late_flag 0
+missing_category 0
+shipping_before_order 0
+extreme_profit_abs_gt_10000 0
+
+Saving cleaned Parquet to HDFS: hdfs://localhost:9000/user/khalil/dataco/curated/orders_clean_parquet
+Saving cleaned CSV to HDFS: hdfs://localhost:9000/user/khalil/dataco/curated/orders_clean_csv
+Parquet read-back rows: 180519
+CSV read-back rows: 180519
+
+=== Spark MLlib ===
+Features: ['Market', 'Order Region', 'Category Name', 'Department Name', 'Customer Segment', 'Shipping Mode', 'Order Item Quantity', 'Order Item Product Price', 'Order Item Discount Rate', 'Days for shipment (scheduled)']
+Leakage control: Delivery Status and Days for shipping (real) are not classification features.
+Regression train/test: 144517 36002
+Regression CV fit seconds: 121.6
+Best regParam: 0.01 Best elasticNetParam: 0.5
+Regression rmse: 1.2666966191439613
+Regression mae: 0.9849715348527959
+Regression r2: 0.39235809490652707
+
+=== Regression predictions sample ===
+[Stage 748:==============>                                          (2 + 2) / 8][Stage 748:============================>                            (4 + 2) / 8][Stage 748:===================================>                     (5 + 2) / 8][Stage 748:==========================================>              (6 + 2) / 8]                                                                                [Stage 751:>                                                        (0 + 2) / 8][Stage 751:==============>                                          (2 + 2) / 8][Stage 751:============================>                            (4 + 2) / 8][Stage 751:==========================================>              (6 + 2) / 8]                                                                                [Stage 753:==============>                                          (2 + 2) / 8][Stage 753:============================>                            (4 + 2) / 8][Stage 753:==========================================>              (6 + 2) / 8]                                                                                [Stage 817:==============>                                          (2 + 2) / 8][Stage 817:============================>                            (4 + 2) / 8][Stage 817:==========================================>              (6 + 2) / 8]                                                                                [Stage 819:============================>                            (4 + 2) / 8][Stage 819:==========================================>              (6 + 2) / 8]                                                                                +-----+------------------+
+|label|prediction        |
++-----+------------------+
+|2.0  |4.032775975143047 |
+|2.0  |2.0606059829097676|
+|2.0  |4.038668483665007 |
+|6.0  |4.038668483665007 |
+|5.0  |4.038668483665007 |
+|4.0  |4.038668483665007 |
+|2.0  |4.032775975143047 |
+|5.0  |4.038668483665007 |
+|2.0  |2.0606059829097676|
+|6.0  |4.025932600894801 |
++-----+------------------+
+only showing top 10 rows
+
+Classification train/test: 144517 36002
+logistic_regression {'accuracy': 0.6949336147991778, 'f1': 0.6887170212178739, 'fit_seconds': 16.2}
+
+=== logistic_regression predictions sample ===
+[Stage 840:==============>                                          (2 + 2) / 8][Stage 840:============================>                            (4 + 2) / 8][Stage 840:===================================>                     (5 + 2) / 8][Stage 840:=================================================>       (7 + 1) / 8]                                                                                [Stage 847:==============>                                          (2 + 2) / 8][Stage 847:============================>                            (4 + 2) / 8][Stage 847:==========================================>              (6 + 2) / 8]                                                                                [Stage 848:==============>                                          (2 + 2) / 8][Stage 848:=====================>                                   (3 + 2) / 8][Stage 848:============================>                            (4 + 2) / 8][Stage 848:===================================>                     (5 + 2) / 8][Stage 848:=================================================>       (7 + 1) / 8]                                                                                [Stage 850:>                                                        (0 + 2) / 8][Stage 850:==============>                                          (2 + 2) / 8][Stage 850:============================>                            (4 + 2) / 8][Stage 850:==========================================>              (6 + 2) / 8]                                                                                [Stage 852:>                                                        (0 + 2) / 8][Stage 852:==============>                                          (2 + 2) / 8][Stage 852:============================>                            (4 + 2) / 8][Stage 852:==========================================>              (6 + 2) / 8]                                                                                [Stage 854:>                                                        (0 + 2) / 8][Stage 854:==============>                                          (2 + 2) / 8][Stage 854:============================>                            (4 + 2) / 8][Stage 854:==========================================>              (6 + 2) / 8]                                                                                [Stage 856:==============>                                          (2 + 2) / 8][Stage 856:============================>                            (4 + 2) / 8][Stage 856:==========================================>              (6 + 2) / 8]                                                                                [Stage 858:>                                                        (0 + 2) / 8][Stage 858:==============>                                          (2 + 2) / 8][Stage 858:============================>                            (4 + 2) / 8][Stage 858:===================================>                     (5 + 2) / 8][Stage 858:==========================================>              (6 + 2) / 8]                                                                                [Stage 860:==============>                                          (2 + 2) / 8][Stage 860:============================>                            (4 + 2) / 8][Stage 860:==========================================>              (6 + 2) / 8][Stage 860:=================================================>       (7 + 1) / 8]                                                                                [Stage 862:============================>                            (4 + 2) / 8][Stage 862:==========================================>              (6 + 2) / 8]                                                                                +-----+----------+----------------------------------------+
+|label|prediction|probability                             |
++-----+----------+----------------------------------------+
+|0.0  |0.0       |[0.5894111426729154,0.4105888573270846] |
+|1.0  |1.0       |[0.04167224825492877,0.9583277517450712]|
+|0.0  |0.0       |[0.5895683824675252,0.4104316175324748] |
+|1.0  |0.0       |[0.5895759322512684,0.41042406774873164]|
+|1.0  |0.0       |[0.5896740756030263,0.4103259243969737] |
++-----+----------+----------------------------------------+
+only showing top 5 rows
+
+random_forest {'accuracy': 0.6889339481139937, 'f1': 0.6867193056366439, 'fit_seconds': 26.1}
+
+=== random_forest predictions sample ===
+[Stage 865:>                                                        (0 + 1) / 1]                                                                                [Stage 866:>                                                        (0 + 1) / 1]                                                                                [Stage 874:>                                                        (0 + 1) / 1]                                                                                [Stage 878:>                                                        (0 + 1) / 1]                                                                                [Stage 885:>                                                        (0 + 1) / 1]                                                                                [Stage 939:>                                                        (0 + 1) / 1]                                                                                [Stage 959:>                                                        (0 + 1) / 1]                                                                                [Stage 976:>                                                        (0 + 1) / 1]                                                                                [Stage 1042:>                                                       (0 + 1) / 1]                                                                                WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by org.apache.spark.util.SizeEstimator$ (file:/home/hatch/workspace/.tools/dataco-runtime/spark-home-nohadoop/jars/spark-core_2.12-3.5.7.jar) to field java.math.BigInteger.mag
+WARNING: Please consider reporting this to the maintainers of org.apache.spark.util.SizeEstimator$
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
++-----+----------+----------------------------------------+
+|label|prediction|probability                             |
++-----+----------+----------------------------------------+
+|0.0  |0.0       |[0.5810646773645034,0.41893532263549665]|
+|1.0  |1.0       |[0.1998236241138648,0.8001763758861352] |
+|0.0  |0.0       |[0.5818325221112586,0.4181674778887414] |
+|1.0  |0.0       |[0.5818325221112586,0.4181674778887414] |
+|1.0  |0.0       |[0.582812991459114,0.4171870085408859]  |
++-----+----------+----------------------------------------+
+only showing top 5 rows
+
+Random forest feature importances (vector):
+(100,[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,45,46,47,48,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,89,90,91,92,93,94,95,96,97,98,99],[6.458757665569144e-05,2.4345211899947836e-05,2.298815909465512e-05,1.4263276784002123e-05,9.90679479802534e-05,1.4816088897975678e-05,0.00021437936613332716,0.0004000462318518693,0.00029872755987977144,0.0003623401631829463,0.00026253918080730213,0.0001196971176149799,0.00018719986336358506,3.274435931148905e-05,0.00031116230782670225,3.421422494347396e-05,1.1713681866143141e-05,8.355266274822533e-06,4.52806984733172e-05,0.00010728989814566309,1.4796515300390273e-05,0.00048449607587057583,3.3043126301021333e-05,1.4349610815265056e-05,0.00010571842754546243,1.18084360308058e-05,0.00020828303718179003,0.00035350710709288857,5.070953581876586e-05,1.5590900206720322e-05,1.608743170267126e-05,5.177157787950027e-05,1.3874700423378695e-05,5.1166262453477965e-06,7.041902403614619e-06,6.862374074255846e-05,2.777352245945198e-05,0.00019959704256841695,1.082607195710138e-05,1.5268106519211075e-05,4.858390862346854e-06,7.067270707482343e-05,1.2157733828497826e-05,3.3363759206206683e-06,8.144080901871594e-06,1.7093252161581238e-05,3.107672019529097e-05,0.00025111266964333476,2.712925148055272e-06,5.401567916474325e-07,8.317913204208194e-06,4.459292997217545e-06,4.4086382575689964e-05,0.00043204411994703356,0.0004799596392292641,1.717134050691693e-05,8.63303742867643e-06,4.902023536741659e-06,8.479619729212297e-06,2.8307717481973033e-06,2.0045640874519725e-05,4.386225677131664e-06,3.7429521502500455e-05,1.4988474771968906e-06,5.8418285525592944e-05,2.7981782562815403e-05,0.0007923761020256989,7.796052356641906e-06,1.2615862813709045e-05,4.901497676491842e-05,9.001075532270002e-05,2.155574229729052e-05,2.84553510328282e-05,4.36874491143952e-06,1.0295730189476172e-05,4.180141777213867e-05,2.2626458201746012e-05,4.968537660320592e-05,5.910584896411605e-05,1.8897682832963836e-05,8.971010532799415e-05,8.906691528956945e-06,0.00023776172040678985,0.00015239768303387994,9.127828937600016e-05,1.5041212463023742e-05,0.00017907790088899858,0.00012581026402757635,0.0003333543790702415,0.31952192467221274,0.12387774213252908,0.14119417596270803,0.04594254018709573,0.00015986564042159502,0.0005937229111589384,0.0010692453005407849,0.3592924477120169])
+
+Saving models to HDFS...
+Saved: hdfs://localhost:9000/user/khalil/dataco/models/shipping_days_linear_regression hdfs://localhost:9000/user/khalil/dataco/models/late_risk_logistic_regression hdfs://localhost:9000/user/khalil/dataco/models/late_risk_random_forest
+Reloaded regression new-case prediction:
++-----------------+
+|prediction       |
++-----------------+
+|3.997452124451886|
++-----------------+
+
+Reloaded logistic_regression new-case prediction:
++----------+----------------------------------------+
+|prediction|probability                             |
++----------+----------------------------------------+
+|0.0       |[0.6298004742732289,0.37019952572677106]|
++----------+----------------------------------------+
+
+Reloaded random_forest new-case prediction:
++----------+---------------------------------------+
+|prediction|probability                            |
++----------+---------------------------------------+
+|0.0       |[0.5862709769509157,0.4137290230490843]|
++----------+---------------------------------------+
+
+
+SUMMARY_JSON: {
+  "spark_version": "3.5.7",
+  "application_id": "local-1798395097780",
+  "raw_rows": 180519,
+  "raw_columns": 53,
+  "cleaned_columns": 55,
+  "data_quality": {
+    "missing_order_id": 0,
+    "missing_region": 0,
+    "invalid_quantity": 0,
+    "invalid_unit_price": 0,
+    "discount_out_of_range": 0,
+    "negative_sales": 0,
+    "invalid_late_flag": 0,
+    "missing_category": 0,
+    "shipping_before_order": 0,
+    "extreme_profit_abs_gt_10000": 0
+  },
+  "regression": {
+    "rmse": 1.2666966191439613,
+    "mae": 0.9849715348527959,
+    "r2": 0.39235809490652707
+  },
+  "classification": {
+    "logistic_regression": {
+      "accuracy": 0.6949336147991778,
+      "f1": 0.6887170212178739,
+      "fit_seconds": 16.2
+    },
+    "random_forest": {
+      "accuracy": 0.6889339481139937,
+      "f1": 0.6867193056366439,
+      "fit_seconds": 26.1
+    }
+  },
+  "hdfs_clean_parquet": "hdfs://localhost:9000/user/khalil/dataco/curated/orders_clean_parquet",
+  "hdfs_clean_csv": "hdfs://localhost:9000/user/khalil/dataco/curated/orders_clean_csv",
+  "models": [
+    "hdfs://localhost:9000/user/khalil/dataco/models/shipping_days_linear_regression",
+    "hdfs://localhost:9000/user/khalil/dataco/models/late_risk_logistic_regression",
+    "hdfs://localhost:9000/user/khalil/dataco/models/late_risk_random_forest"
+  ]
+}

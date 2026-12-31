@@ -1,0 +1,24 @@
+Market,Order_Region,sales,rank_in_market
+Africa,West Africa,727951.19,1
+Africa,North Africa,634752.22,2
+Africa,East Africa,376234.9,3
+Africa,Central Africa,327263.02,4
+Africa,Southern Africa,228251.59,5
+Europe,Western Europe,5894380.77,1
+Europe,Northern Europe,2155830.65,2
+Europe,Southern Europe,2047918.82,3
+Europe,Eastern Europe,774266.57,4
+LATAM,Central America,5665712.1,1
+LATAM,South America,2960881.41,2
+LATAM,Caribbean,1651019.33,3
+Pacific Asia,Oceania,2016654.2,1
+Pacific Asia,Southeast Asia,1932495.57,2
+Pacific Asia,South Asia,1553680.92,3
+Pacific Asia,Eastern Asia,1486401.34,4
+Pacific Asia,West Asia,1174671.78,5
+Pacific Asia,Central Asia,109839.93,6
+USCA,West of USA ,1571415.96,1
+USCA,East of USA,1371111.99,2
+USCA,US Center ,1151355.77,3
+USCA,South of  USA ,785783.95,4
+USCA,Canada,186861.04,5

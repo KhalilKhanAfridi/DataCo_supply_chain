@@ -1,0 +1,7 @@
+{
+  "name": "DataCo Supply Chain",
+  "dataColors": ["#12395B", "#1F6FB2", "#15917B", "#F2A541", "#D64545", "#7A6FF0", "#4C956C", "#8D99AE"],
+  "background": "#FFFFFF",
+  "foreground": "#162B3D",
+  "tableAccent": "#1F6FB2"
+}

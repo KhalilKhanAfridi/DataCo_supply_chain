@@ -1,0 +1,12 @@
+rule,violations
+missing_order_id,0
+missing_region,0
+invalid_quantity,0
+invalid_unit_price,0
+discount_out_of_range,0
+negative_sales,0
+invalid_late_flag,0
+missing_category,0
+shipping_before_order,0
+extreme_profit_abs_gt_10000,0
+duplicate_order_item_id,0

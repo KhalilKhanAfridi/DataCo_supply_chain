@@ -1,0 +1,23 @@
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+[Stage 0:>                                                          (0 + 1) / 1]                                                                                [Stage 1:>                                                          (0 + 2) / 8][Stage 1:==============>                                            (2 + 2) / 8][Stage 1:=============================>                             (4 + 2) / 8][Stage 1:============================================>              (6 + 2) / 8]                                                                                [Stage 2:==============>                                            (2 + 2) / 8][Stage 2:=============================>                             (4 + 2) / 8][Stage 2:============================================>              (6 + 2) / 8][Stage 4:>                                                          (0 + 2) / 3][Stage 4:>                                                          (0 + 3) / 3]                                                                                Streaming prep rows: 180519
+stream_01.csv rows=9026 date_min=2015-01-01 00:00:00 date_max=2015-02-22 21:38:00
+stream_02.csv rows=9026 date_min=2015-02-22 22:20:00 date_max=2015-04-16 07:02:00
+stream_03.csv rows=9026 date_min=2015-04-16 07:02:00 date_max=2015-06-07 23:25:00
+stream_04.csv rows=9026 date_min=2015-06-07 23:46:00 date_max=2015-07-30 17:13:00
+stream_05.csv rows=9026 date_min=2015-07-30 17:13:00 date_max=2015-09-21 13:28:00
+stream_06.csv rows=9026 date_min=2015-09-21 14:10:00 date_max=2015-11-13 03:45:00
+stream_07.csv rows=9026 date_min=2015-11-13 03:45:00 date_max=2016-01-03 23:29:00
+stream_08.csv rows=9026 date_min=2016-01-03 23:29:00 date_max=2016-02-26 05:32:00
+stream_09.csv rows=9026 date_min=2016-02-26 05:32:00 date_max=2016-04-19 03:11:00
+stream_10.csv rows=9026 date_min=2016-04-19 03:32:00 date_max=2016-06-11 13:06:00
+stream_11.csv rows=9026 date_min=2016-06-11 13:27:00 date_max=2016-08-03 20:33:00
+stream_12.csv rows=9026 date_min=2016-08-03 20:33:00 date_max=2016-09-24 21:11:00
+stream_13.csv rows=9026 date_min=2016-09-24 21:11:00 date_max=2016-11-16 09:01:00
+stream_14.csv rows=9026 date_min=2016-11-16 09:01:00 date_max=2017-01-08 02:49:00
+stream_15.csv rows=9026 date_min=2017-01-08 03:10:00 date_max=2017-03-01 08:42:00
+stream_16.csv rows=9026 date_min=2017-03-01 08:42:00 date_max=2017-04-22 15:17:00
+stream_17.csv rows=9026 date_min=2017-04-22 15:38:00 date_max=2017-06-14 07:19:00
+stream_18.csv rows=9026 date_min=2017-06-14 07:19:00 date_max=2017-08-06 17:56:00
+stream_19.csv rows=9026 date_min=2017-08-06 18:17:00 date_max=2017-09-28 07:53:00
+stream_20.csv rows=9025 date_min=2017-09-28 07:53:00 date_max=2018-01-31 23:38:00

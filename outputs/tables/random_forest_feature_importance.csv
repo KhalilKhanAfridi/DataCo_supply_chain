@@ -1,0 +1,21 @@
+feature,importance
+cat__Shipping Mode_Standard Class,0.39539770426147275
+num__Days for shipment (scheduled),0.2308522475775227
+cat__Shipping Mode_First Class,0.18959399515891248
+cat__Shipping Mode_Second Class,0.13731457864288896
+cat__Shipping Mode_Same Day,0.027386206904741937
+num__Order Item Discount Rate,0.002097658071760781
+num__Order Item Product Price,0.0016210391006055128
+cat__Order Region_Western Europe,0.0007551470220560189
+cat__Order Region_Canada,0.0007416675369174678
+cat__Customer Segment_Consumer,0.0007169913060348114
+num__Order Item Quantity,0.0006597135212264543
+cat__Customer Segment_Home Office,0.000632190722869083
+cat__Order Region_South of  USA ,0.0006244480553891817
+cat__Customer Segment_Corporate,0.0005906146901769678
+cat__Order Region_Central Asia,0.00055374379509799
+cat__Order Region_Caribbean,0.0004798071991871621
+cat__Category Name_Indoor/Outdoor Games,0.00046846223412248464
+cat__Market_Pacific Asia,0.0004327336591778342
+cat__Category Name_Hockey,0.0004319112919779266
+cat__Market_LATAM,0.0003454684812622162

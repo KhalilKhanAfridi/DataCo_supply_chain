@@ -1,0 +1,14 @@
+-- Paste each measure into Power BI Desktop: Modeling -> New measure
+-- Adjust table/column names if your imported table names differ.
+
+Total Orders = SUM(sales_by_region[orders])
+Total Sales = SUM(sales_by_region[sales])
+Total Profit = SUM(sales_by_region[profit])
+Total Quantity = SUM(sales_by_region[quantity])
+Late Rate = AVERAGE(sales_by_region[late_rate])
+Avg Shipping Days = AVERAGE(sales_by_region[avg_shipping_days])
+Profit Margin = DIVIDE([Total Profit], [Total Sales])
+Revenue = [Total Sales]
+Expenses = [Revenue] - [Total Profit]
+Distinct Regions = DISTINCTCOUNT(sales_by_region[Order Region])
+Top Region Sales = MAXX(sales_by_region, sales_by_region[sales])

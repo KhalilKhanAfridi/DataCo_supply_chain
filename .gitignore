@@ -1,0 +1,18 @@
+# Dataset and local outputs
+data/*.csv
+!data/DescriptionDataCoSupplyChain.csv
+outputs/streaming_files/
+outputs/*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Secrets and local config
+.env
+*.json
+!outputs/*.json
+!powerbi/dataco_theme.json
+credentials/

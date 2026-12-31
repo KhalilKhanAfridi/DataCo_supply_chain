@@ -1,0 +1,124 @@
+$ hdfs dfs -ls -R /user/khalil/dataco/curated
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+drwxr-xr-x   - khalil supergroup          0 2026-12-27 18:12 /user/khalil/dataco/curated/orders_clean_csv
+-rw-r--r--   1 khalil supergroup          0 2026-12-27 18:12 /user/khalil/dataco/curated/orders_clean_csv/_SUCCESS
+-rw-r--r--   1 khalil supergroup   14501664 2026-12-27 18:12 /user/khalil/dataco/curated/orders_clean_csv/part-00000-faa2d3bb-8044-445d-b209-c2853c55a62c-c000.csv
+-rw-r--r--   1 khalil supergroup   14494938 2026-12-27 18:12 /user/khalil/dataco/curated/orders_clean_csv/part-00001-faa2d3bb-8044-445d-b209-c2853c55a62c-c000.csv
+-rw-r--r--   1 khalil supergroup   14513352 2026-12-27 18:12 /user/khalil/dataco/curated/orders_clean_csv/part-00002-faa2d3bb-8044-445d-b209-c2853c55a62c-c000.csv
+-rw-r--r--   1 khalil supergroup   14473002 2026-12-27 18:12 /user/khalil/dataco/curated/orders_clean_csv/part-00003-faa2d3bb-8044-445d-b209-c2853c55a62c-c000.csv
+-rw-r--r--   1 khalil supergroup   14466783 2026-12-27 18:12 /user/khalil/dataco/curated/orders_clean_csv/part-00004-faa2d3bb-8044-445d-b209-c2853c55a62c-c000.csv
+-rw-r--r--   1 khalil supergroup   14467744 2026-12-27 18:12 /user/khalil/dataco/curated/orders_clean_csv/part-00005-faa2d3bb-8044-445d-b209-c2853c55a62c-c000.csv
+-rw-r--r--   1 khalil supergroup   14461014 2026-12-27 18:12 /user/khalil/dataco/curated/orders_clean_csv/part-00006-faa2d3bb-8044-445d-b209-c2853c55a62c-c000.csv
+-rw-r--r--   1 khalil supergroup    9624944 2026-12-27 18:12 /user/khalil/dataco/curated/orders_clean_csv/part-00007-faa2d3bb-8044-445d-b209-c2853c55a62c-c000.csv
+drwxr-xr-x   - khalil supergroup          0 2026-12-27 18:12 /user/khalil/dataco/curated/orders_clean_parquet
+-rw-r--r--   1 khalil supergroup          0 2026-12-27 18:12 /user/khalil/dataco/curated/orders_clean_parquet/_SUCCESS
+-rw-r--r--   1 khalil supergroup    1994690 2026-12-27 18:12 /user/khalil/dataco/curated/orders_clean_parquet/part-00000-d5c49fea-07e6-42ee-b036-a218ac890425-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup    1943190 2026-12-27 18:12 /user/khalil/dataco/curated/orders_clean_parquet/part-00001-d5c49fea-07e6-42ee-b036-a218ac890425-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup    1976556 2026-12-27 18:12 /user/khalil/dataco/curated/orders_clean_parquet/part-00002-d5c49fea-07e6-42ee-b036-a218ac890425-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup    1905732 2026-12-27 18:12 /user/khalil/dataco/curated/orders_clean_parquet/part-00003-d5c49fea-07e6-42ee-b036-a218ac890425-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup    1936485 2026-12-27 18:12 /user/khalil/dataco/curated/orders_clean_parquet/part-00004-d5c49fea-07e6-42ee-b036-a218ac890425-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup    1918480 2026-12-27 18:12 /user/khalil/dataco/curated/orders_clean_parquet/part-00005-d5c49fea-07e6-42ee-b036-a218ac890425-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup    1850031 2026-12-27 18:12 /user/khalil/dataco/curated/orders_clean_parquet/part-00006-d5c49fea-07e6-42ee-b036-a218ac890425-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup    1314006 2026-12-27 18:12 /user/khalil/dataco/curated/orders_clean_parquet/part-00007-d5c49fea-07e6-42ee-b036-a218ac890425-c000.snappy.parquet
+$ hdfs dfs -du -h curated parquet/csv
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+0       0       /user/khalil/dataco/curated/orders_clean_parquet/_SUCCESS
+1.9 M   1.9 M   /user/khalil/dataco/curated/orders_clean_parquet/part-00000-d5c49fea-07e6-42ee-b036-a218ac890425-c000.snappy.parquet
+1.9 M   1.9 M   /user/khalil/dataco/curated/orders_clean_parquet/part-00001-d5c49fea-07e6-42ee-b036-a218ac890425-c000.snappy.parquet
+1.9 M   1.9 M   /user/khalil/dataco/curated/orders_clean_parquet/part-00002-d5c49fea-07e6-42ee-b036-a218ac890425-c000.snappy.parquet
+1.8 M   1.8 M   /user/khalil/dataco/curated/orders_clean_parquet/part-00003-d5c49fea-07e6-42ee-b036-a218ac890425-c000.snappy.parquet
+1.8 M   1.8 M   /user/khalil/dataco/curated/orders_clean_parquet/part-00004-d5c49fea-07e6-42ee-b036-a218ac890425-c000.snappy.parquet
+1.8 M   1.8 M   /user/khalil/dataco/curated/orders_clean_parquet/part-00005-d5c49fea-07e6-42ee-b036-a218ac890425-c000.snappy.parquet
+1.8 M   1.8 M   /user/khalil/dataco/curated/orders_clean_parquet/part-00006-d5c49fea-07e6-42ee-b036-a218ac890425-c000.snappy.parquet
+1.3 M   1.3 M   /user/khalil/dataco/curated/orders_clean_parquet/part-00007-d5c49fea-07e6-42ee-b036-a218ac890425-c000.snappy.parquet
+0       0       /user/khalil/dataco/curated/orders_clean_csv/_SUCCESS
+13.8 M  13.8 M  /user/khalil/dataco/curated/orders_clean_csv/part-00000-faa2d3bb-8044-445d-b209-c2853c55a62c-c000.csv
+13.8 M  13.8 M  /user/khalil/dataco/curated/orders_clean_csv/part-00001-faa2d3bb-8044-445d-b209-c2853c55a62c-c000.csv
+13.8 M  13.8 M  /user/khalil/dataco/curated/orders_clean_csv/part-00002-faa2d3bb-8044-445d-b209-c2853c55a62c-c000.csv
+13.8 M  13.8 M  /user/khalil/dataco/curated/orders_clean_csv/part-00003-faa2d3bb-8044-445d-b209-c2853c55a62c-c000.csv
+13.8 M  13.8 M  /user/khalil/dataco/curated/orders_clean_csv/part-00004-faa2d3bb-8044-445d-b209-c2853c55a62c-c000.csv
+13.8 M  13.8 M  /user/khalil/dataco/curated/orders_clean_csv/part-00005-faa2d3bb-8044-445d-b209-c2853c55a62c-c000.csv
+13.8 M  13.8 M  /user/khalil/dataco/curated/orders_clean_csv/part-00006-faa2d3bb-8044-445d-b209-c2853c55a62c-c000.csv
+9.2 M   9.2 M   /user/khalil/dataco/curated/orders_clean_csv/part-00007-faa2d3bb-8044-445d-b209-c2853c55a62c-c000.csv
+$ hdfs dfs -du -s -h models
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+21.3 K   21.3 K   /user/khalil/dataco/models/shipping_days_linear_regression
+24.3 K   24.3 K   /user/khalil/dataco/models/late_risk_logistic_regression
+110.1 K  110.1 K  /user/khalil/dataco/models/late_risk_random_forest
+$ hdfs fsck curated parquet
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+Connecting to namenode via http://localhost:9870/fsck?ugi=khalil&files=1&blocks=1&path=%2Fuser%2Fkhalil%2Fdataco%2Fcurated%2Forders_clean_parquet
+FSCK started by khalil (auth:SIMPLE) from /127.0.0.1 for path /user/khalil/dataco/curated/orders_clean_parquet at Sun Dec 27 18:17:41 UTC 2026
+
+/user/khalil/dataco/curated/orders_clean_parquet <dir>
+/user/khalil/dataco/curated/orders_clean_parquet/_SUCCESS 0 bytes, replicated: replication=1, 0 block(s):  OK
+
+/user/khalil/dataco/curated/orders_clean_parquet/part-00000-d5c49fea-07e6-42ee-b036-a218ac890425-c000.snappy.parquet 1994690 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-340712630-127.0.0.1-1798394227688:blk_1073741834_1010 len=1994690 Live_repl=1
+
+/user/khalil/dataco/curated/orders_clean_parquet/part-00001-d5c49fea-07e6-42ee-b036-a218ac890425-c000.snappy.parquet 1943190 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-340712630-127.0.0.1-1798394227688:blk_1073741833_1009 len=1943190 Live_repl=1
+
+/user/khalil/dataco/curated/orders_clean_parquet/part-00002-d5c49fea-07e6-42ee-b036-a218ac890425-c000.snappy.parquet 1976556 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-340712630-127.0.0.1-1798394227688:blk_1073741836_1012 len=1976556 Live_repl=1
+
+/user/khalil/dataco/curated/orders_clean_parquet/part-00003-d5c49fea-07e6-42ee-b036-a218ac890425-c000.snappy.parquet 1905732 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-340712630-127.0.0.1-1798394227688:blk_1073741835_1011 len=1905732 Live_repl=1
+
+/user/khalil/dataco/curated/orders_clean_parquet/part-00004-d5c49fea-07e6-42ee-b036-a218ac890425-c000.snappy.parquet 1936485 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-340712630-127.0.0.1-1798394227688:blk_1073741837_1013 len=1936485 Live_repl=1
+
+/user/khalil/dataco/curated/orders_clean_parquet/part-00005-d5c49fea-07e6-42ee-b036-a218ac890425-c000.snappy.parquet 1918480 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-340712630-127.0.0.1-1798394227688:blk_1073741838_1014 len=1918480 Live_repl=1
+
+/user/khalil/dataco/curated/orders_clean_parquet/part-00006-d5c49fea-07e6-42ee-b036-a218ac890425-c000.snappy.parquet 1850031 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-340712630-127.0.0.1-1798394227688:blk_1073741839_1015 len=1850031 Live_repl=1
+
+/user/khalil/dataco/curated/orders_clean_parquet/part-00007-d5c49fea-07e6-42ee-b036-a218ac890425-c000.snappy.parquet 1314006 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-340712630-127.0.0.1-1798394227688:blk_1073741840_1016 len=1314006 Live_repl=1
+
+
+Status: HEALTHY
+ Number of data-nodes:	1
+ Number of racks:		1
+ Total dirs:			1
+ Total symlinks:		0
+
+Replicated Blocks:
+ Total size:	14839170 B
+ Total files:	9
+ Total blocks (validated):	8 (avg. block size 1854896 B)
+ Minimally replicated blocks:	8 (100.0 %)
+ Over-replicated blocks:	0 (0.0 %)
+ Under-replicated blocks:	0 (0.0 %)
+ Mis-replicated blocks:		0 (0.0 %)
+ Default replication factor:	1
+ Average block replication:	1.0
+ Missing blocks:		0
+ Corrupt blocks:		0
+ Missing replicas:		0 (0.0 %)
+ Blocks queued for replication:	0
+
+Erasure Coded Block Groups:
+ Total size:	0 B
+ Total files:	0
+ Total block groups (validated):	0
+ Minimally erasure-coded block groups:	0
+ Over-erasure-coded block groups:	0
+ Under-erasure-coded block groups:	0
+ Unsatisfactory placement block groups:	0
+ Average block group size:	0.0
+ Missing block groups:		0
+ Corrupt block groups:		0
+ Missing internal blocks:	0
+ Blocks queued for replication:	0
+FSCK ended at Sun Dec 27 18:17:41 UTC 2026 in 71 milliseconds
+
+
+The filesystem under path '/user/khalil/dataco/curated/orders_clean_parquet' is HEALTHY
+$ hdfs dfs -du -h /user/khalil/dataco
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+120.0 M  120.0 M  /user/khalil/dataco/curated
+155.7 K  155.7 K  /user/khalil/dataco/models
+91.5 M   91.5 M   /user/khalil/dataco/raw
+0        0        /user/khalil/dataco/streaming

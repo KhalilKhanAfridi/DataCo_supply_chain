@@ -1,0 +1,111 @@
+{
+  "source_file": "DataCoSupplyChainDataset.csv",
+  "rows": 180519,
+  "columns": 53,
+  "required_columns_missing": [],
+  "date_min": "2015-01-01 00:00:00",
+  "date_max": "2018-01-31 23:38:00",
+  "markets": [
+    "Africa",
+    "Europe",
+    "LATAM",
+    "Pacific Asia",
+    "USCA"
+  ],
+  "regions": 23,
+  "categories": 50,
+  "departments": [
+    "Apparel",
+    "Book Shop",
+    "Discs Shop",
+    "Fan Shop",
+    "Fitness",
+    "Footwear",
+    "Golf",
+    "Health and Beauty ",
+    "Outdoors",
+    "Pet Shop",
+    "Technology"
+  ],
+  "shipping_modes": [
+    "First Class",
+    "Same Day",
+    "Second Class",
+    "Standard Class"
+  ],
+  "total_sales": 36784735.01337984,
+  "total_profit": 3966902.9740503575,
+  "late_rate": 0.5482913155955883,
+  "avg_shipping_days": 3.4976539865609713,
+  "duplicate_rows": 0,
+  "missing_cells": 336209,
+  "data_quality": [
+    {
+      "rule": "missing_order_id",
+      "violations": 0
+    },
+    {
+      "rule": "missing_region",
+      "violations": 0
+    },
+    {
+      "rule": "invalid_quantity",
+      "violations": 0
+    },
+    {
+      "rule": "invalid_unit_price",
+      "violations": 0
+    },
+    {
+      "rule": "discount_out_of_range",
+      "violations": 0
+    },
+    {
+      "rule": "negative_sales",
+      "violations": 0
+    },
+    {
+      "rule": "invalid_late_flag",
+      "violations": 0
+    },
+    {
+      "rule": "missing_category",
+      "violations": 0
+    },
+    {
+      "rule": "shipping_before_order",
+      "violations": 0
+    },
+    {
+      "rule": "extreme_profit_abs_gt_10000",
+      "violations": 0
+    },
+    {
+      "rule": "duplicate_order_item_id",
+      "violations": 0
+    }
+  ],
+  "regression": {
+    "target": "Days for shipping (real)",
+    "train_rows": 144415,
+    "test_rows": 36104,
+    "rmse": 1.2735021027402393,
+    "mae": 0.993810130517071,
+    "r2": 0.39029389696769523
+  },
+  "classification": {
+    "target": "Late_delivery_risk",
+    "train_rows": 144415,
+    "test_rows": 36104,
+    "models": {
+      "logistic_regression": {
+        "accuracy": 0.6928872147130511,
+        "f1": 0.6581997533908754
+      },
+      "random_forest": {
+        "accuracy": 0.6884001772656769,
+        "f1": 0.6729080653602373
+      }
+    }
+  }
+}
