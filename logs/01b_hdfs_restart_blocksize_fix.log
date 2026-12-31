@@ -1,0 +1,106 @@
++ hdfs --daemon stop secondarynamenode
++ hdfs --daemon stop datanode
++ hdfs --daemon stop namenode
++ sleep 3
++ hdfs --daemon start namenode
++ sleep 5
++ hdfs --daemon start datanode
++ sleep 5
++ hdfs --daemon start secondarynamenode
++ sleep 3
++ jps
+6899 SecondaryNameNode
+6675 NameNode
+6791 DataNode
+6952 Jps
++ hdfs dfs -rm -f /user/khalil/dataco/raw/DataCoSupplyChainDataset.csv
+rm: Cannot delete /user/khalil/dataco/raw/DataCoSupplyChainDataset.csv. Name node is in safe mode.
++ hdfs dfs -D dfs.blocksize=16777216 -put /home/hatch/workspace/your_files/dataco-portfolio-project/DataCo_Supply_Chain_Portfolio_Project/data/DataCoSupplyChainDataset.csv /user/khalil/dataco/raw/
+put: `/user/khalil/dataco/raw/DataCoSupplyChainDataset.csv': File exists
++ hdfs dfs -ls /user/khalil/dataco/raw/
+Found 2 items
+-rw-r--r--   1 khalil supergroup   95910149 2026-12-27 17:57 /user/khalil/dataco/raw/DataCoSupplyChainDataset.csv
+-rw-r--r--   1 khalil supergroup       3444 2026-12-27 17:57 /user/khalil/dataco/raw/DescriptionDataCoSupplyChain.csv
++ hdfs fsck /user/khalil/dataco/raw/DataCoSupplyChainDataset.csv -files -blocks
++ tail -20
+Connecting to namenode via http://localhost:9870/fsck?ugi=khalil&files=1&blocks=1&path=%2Fuser%2Fkhalil%2Fdataco%2Fraw%2FDataCoSupplyChainDataset.csv
+ Missing replicas:		0 (0.0 %)
+ Blocks queued for replication:	0
+
+Erasure Coded Block Groups:
+ Total size:	0 B
+ Total files:	0
+ Total block groups (validated):	0
+ Minimally erasure-coded block groups:	0
+ Over-erasure-coded block groups:	0
+ Under-erasure-coded block groups:	0
+ Unsatisfactory placement block groups:	0
+ Average block group size:	0.0
+ Missing block groups:		0
+ Corrupt block groups:		0
+ Missing internal blocks:	0
+ Blocks queued for replication:	0
+FSCK ended at Sun Dec 27 17:59:13 UTC 2026 in 20 milliseconds
+
+
+The filesystem under path '/user/khalil/dataco/raw/DataCoSupplyChainDataset.csv' is HEALTHY
++ hdfs dfsadmin -safemode wait
+Safe mode is OFF
++ hdfs dfs -rm -f /user/khalil/dataco/raw/DataCoSupplyChainDataset.csv
+Deleted /user/khalil/dataco/raw/DataCoSupplyChainDataset.csv
++ hdfs dfs -D dfs.blocksize=16777216 -put /home/hatch/workspace/your_files/dataco-portfolio-project/DataCo_Supply_Chain_Portfolio_Project/data/DataCoSupplyChainDataset.csv /user/khalil/dataco/raw/
++ hdfs dfs -ls /user/khalil/dataco/raw/
+Found 2 items
+-rw-r--r--   1 khalil supergroup   95910149 2026-12-27 17:59 /user/khalil/dataco/raw/DataCoSupplyChainDataset.csv
+-rw-r--r--   1 khalil supergroup       3444 2026-12-27 17:57 /user/khalil/dataco/raw/DescriptionDataCoSupplyChain.csv
++ hdfs fsck /user/khalil/dataco/raw/DataCoSupplyChainDataset.csv -files -blocks -locations
+Connecting to namenode via http://localhost:9870/fsck?ugi=khalil&files=1&blocks=1&locations=1&path=%2Fuser%2Fkhalil%2Fdataco%2Fraw%2FDataCoSupplyChainDataset.csv
+FSCK started by khalil (auth:SIMPLE) from /127.0.0.1 for path /user/khalil/dataco/raw/DataCoSupplyChainDataset.csv at Sun Dec 27 17:59:38 UTC 2026
+
+/user/khalil/dataco/raw/DataCoSupplyChainDataset.csv 95910149 bytes, replicated: replication=1, 6 block(s):  OK
+0. BP-340712630-127.0.0.1-1798394227688:blk_1073741827_1003 len=16777216 Live_repl=1  [DatanodeInfoWithStorage[127.0.0.1:9866,DS-6c5e73cb-6d6d-4f2d-9fc4-b3a4b14168b3,DISK]]
+1. BP-340712630-127.0.0.1-1798394227688:blk_1073741828_1004 len=16777216 Live_repl=1  [DatanodeInfoWithStorage[127.0.0.1:9866,DS-6c5e73cb-6d6d-4f2d-9fc4-b3a4b14168b3,DISK]]
+2. BP-340712630-127.0.0.1-1798394227688:blk_1073741829_1005 len=16777216 Live_repl=1  [DatanodeInfoWithStorage[127.0.0.1:9866,DS-6c5e73cb-6d6d-4f2d-9fc4-b3a4b14168b3,DISK]]
+3. BP-340712630-127.0.0.1-1798394227688:blk_1073741830_1006 len=16777216 Live_repl=1  [DatanodeInfoWithStorage[127.0.0.1:9866,DS-6c5e73cb-6d6d-4f2d-9fc4-b3a4b14168b3,DISK]]
+4. BP-340712630-127.0.0.1-1798394227688:blk_1073741831_1007 len=16777216 Live_repl=1  [DatanodeInfoWithStorage[127.0.0.1:9866,DS-6c5e73cb-6d6d-4f2d-9fc4-b3a4b14168b3,DISK]]
+5. BP-340712630-127.0.0.1-1798394227688:blk_1073741832_1008 len=12024069 Live_repl=1  [DatanodeInfoWithStorage[127.0.0.1:9866,DS-6c5e73cb-6d6d-4f2d-9fc4-b3a4b14168b3,DISK]]
+
+
+Status: HEALTHY
+ Number of data-nodes:	1
+ Number of racks:		1
+ Total dirs:			0
+ Total symlinks:		0
+
+Replicated Blocks:
+ Total size:	95910149 B
+ Total files:	1
+ Total blocks (validated):	6 (avg. block size 15985024 B)
+ Minimally replicated blocks:	6 (100.0 %)
+ Over-replicated blocks:	0 (0.0 %)
+ Under-replicated blocks:	0 (0.0 %)
+ Mis-replicated blocks:		0 (0.0 %)
+ Default replication factor:	1
+ Average block replication:	1.0
+ Missing blocks:		0
+ Corrupt blocks:		0
+ Missing replicas:		0 (0.0 %)
+ Blocks queued for replication:	0
+
+Erasure Coded Block Groups:
+ Total size:	0 B
+ Total files:	0
+ Total block groups (validated):	0
+ Minimally erasure-coded block groups:	0
+ Over-erasure-coded block groups:	0
+ Under-erasure-coded block groups:	0
+ Unsatisfactory placement block groups:	0
+ Average block group size:	0.0
+ Missing block groups:		0
+ Corrupt block groups:		0
+ Missing internal blocks:	0
+ Blocks queued for replication:	0
+FSCK ended at Sun Dec 27 17:59:38 UTC 2026 in 3 milliseconds
+
+
+The filesystem under path '/user/khalil/dataco/raw/DataCoSupplyChainDataset.csv' is HEALTHY

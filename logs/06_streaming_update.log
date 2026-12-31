@@ -1,0 +1,76 @@
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+18:20:31.950 [Thread-3] WARN  org.apache.spark.sql.execution.streaming.ResolveWriteToStream - Temporary checkpoint location created which is deleted normally when the query didn't fail: /tmp/temporary-e57af912-50f2-44b5-9610-a6f9e0679279. If it's required to delete it under any circumstances, please set spark.sql.streaming.forceDeleteTempCheckpointLocation to true. Important to know deleting temp checkpoint folder is best effort.
+18:20:31.992 [Thread-3] WARN  org.apache.spark.sql.execution.streaming.ResolveWriteToStream - spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+[Stage 0:>                                                          (0 + 2) / 5][Stage 0:=======================>                                   (2 + 2) / 5][Stage 0:===============================================>           (4 + 1) / 5][Stage 1:>                                                          (0 + 2) / 8][Stage 1:==============>                                            (2 + 2) / 8][Stage 1:=============================>                             (4 + 2) / 8][Stage 1:============================================>              (6 + 2) / 8]                                                                                [Stage 2:=======================>                                   (2 + 2) / 5][Stage 2:===============================================>           (4 + 1) / 5][Stage 3:==============>                                            (2 + 2) / 8][Stage 3:=============================>                             (4 + 2) / 8][Stage 3:============================================>              (6 + 2) / 8]                                                                                [Stage 4:=======================>                                   (2 + 2) / 5][Stage 5:==============>                                            (2 + 2) / 8][Stage 5:=============================>                             (4 + 2) / 8][Stage 5:============================================>              (6 + 2) / 8]                                                                                [Stage 6:===============================================>           (4 + 1) / 5][Stage 7:==============>                                            (2 + 2) / 8][Stage 7:=============================>                             (4 + 2) / 8][Stage 7:============================================>              (6 + 2) / 8]                                                                                [Stage 9:==============>                                            (2 + 2) / 8][Stage 9:=============================>                             (4 + 2) / 8][Stage 9:============================================>              (6 + 2) / 8]                                                                                Update-mode memory rows: 222
+
+=== Update-mode streaming output sample ===
++------------------------------------------+---------------+--------------+-----------+---------+------+
+|window                                    |Order Region   |total_quantity|total_sales|late_rate|orders|
++------------------------------------------+---------------+--------------+-----------+---------+------+
+|{2014-12-06 00:00:00, 2015-01-05 00:00:00}|Caribbean      |330           |27354.44   |0.5203   |148   |
+|{2014-12-06 00:00:00, 2015-01-05 00:00:00}|Central America|792           |70528.72   |0.5434   |357   |
+|{2014-12-06 00:00:00, 2015-01-05 00:00:00}|South America  |389           |36828.82   |0.4759   |187   |
+|{2015-01-05 00:00:00, 2015-02-04 00:00:00}|Caribbean      |1847          |155985.92  |0.5558   |806   |
+|{2015-01-05 00:00:00, 2015-02-04 00:00:00}|Central America|5980          |537630.87  |0.5563   |2702  |
+|{2015-01-05 00:00:00, 2015-02-04 00:00:00}|South America  |3587          |322070.27  |0.531    |1631  |
+|{2015-02-04 00:00:00, 2015-03-06 00:00:00}|Caribbean      |2308          |202571.94  |0.5866   |1033  |
+|{2015-02-04 00:00:00, 2015-03-06 00:00:00}|Central America|6024          |533112.81  |0.5392   |2704  |
+|{2015-02-04 00:00:00, 2015-03-06 00:00:00}|South America  |3104          |269112.89  |0.5354   |1414  |
+|{2015-03-06 00:00:00, 2015-04-05 00:00:00}|Caribbean      |1876          |168436.38  |0.5308   |844   |
+|{2015-03-06 00:00:00, 2015-04-05 00:00:00}|Central America|6570          |583236.36  |0.5283   |2955  |
+|{2015-03-06 00:00:00, 2015-04-05 00:00:00}|South America  |3058          |262571.91  |0.5647   |1337  |
+|{2015-04-05 00:00:00, 2015-05-05 00:00:00}|Caribbean      |1652          |145447.97  |0.5161   |744   |
+|{2015-04-05 00:00:00, 2015-05-05 00:00:00}|Central America|6942          |628238.9   |0.5531   |3137  |
+|{2015-04-05 00:00:00, 2015-05-05 00:00:00}|South America  |2699          |236357.57  |0.5655   |1213  |
+|{2015-05-05 00:00:00, 2015-06-04 00:00:00}|Caribbean      |1393          |130705.41  |0.5031   |638   |
+|{2015-05-05 00:00:00, 2015-06-04 00:00:00}|Central America|4670          |401801.81  |0.5671   |2102  |
+|{2015-05-05 00:00:00, 2015-06-04 00:00:00}|Northern Europe|290           |26679.62   |0.4419   |129   |
+|{2015-05-05 00:00:00, 2015-06-04 00:00:00}|South America  |4067          |360195.47  |0.5304   |1823  |
+|{2015-05-05 00:00:00, 2015-06-04 00:00:00}|Southern Europe|354           |29660.07   |0.4631   |149   |
++------------------------------------------+---------------+--------------+-----------+---------+------+
+only showing top 20 rows
+
+$ hdfs dfs -du -h streaming
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+28.2 K  28.2 K  /user/khalil/dataco/streaming/checkpoint_append
+11.7 M  11.7 M  /user/khalil/dataco/streaming/input
+88.8 K  88.8 K  /user/khalil/dataco/streaming/windowed_parquet
+$ hdfs dfs -ls windowed_parquet
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+Found 35 items
+drwxr-xr-x   - khalil supergroup          0 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/_spark_metadata
+-rw-r--r--   1 khalil supergroup       2766 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00000-0a593a5a-9c91-4887-b172-c90f21096c0e-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2459 2026-12-27 18:18 /user/khalil/dataco/streaming/windowed_parquet/part-00000-191bcd7a-ca21-41cc-8785-b4c140778ab9-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2541 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00000-40d181be-b55b-4ac6-9006-5494b2c9ae75-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup        988 2026-12-27 18:18 /user/khalil/dataco/streaming/windowed_parquet/part-00000-864aecad-fd00-46d6-bfb3-b267abf30dcd-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup        988 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00000-a287c408-413a-49d3-8c9d-cbb1de5d8df9-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2405 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00000-fc5777a5-a827-463c-bee1-27961fb5d8e3-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2406 2026-12-27 18:18 /user/khalil/dataco/streaming/windowed_parquet/part-00001-28229ab2-d1ce-4c0b-9cc0-a3bb016cfccd-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2429 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00001-9d32c13d-37ee-4f8e-a5ea-fcfea52e5b16-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2510 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00001-a471e6f6-8e51-4866-a04f-cb94d6ce549a-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2335 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00001-ee36a2d1-d2ee-491d-abc0-8bf0409900e8-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2523 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00002-390493b9-3bec-48ba-bf54-48624c74b17e-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2365 2026-12-27 18:18 /user/khalil/dataco/streaming/windowed_parquet/part-00002-438112f0-bb6f-40ef-89a9-86db78688b71-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2644 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00002-793abd26-b839-4dfe-aae4-656493c4efad-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2433 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00002-c9c06352-2236-4675-8135-53b505088889-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2637 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00003-61477c6b-0984-442d-a82a-be78653afd37-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2385 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00003-958a2d1d-b34c-4b2d-bd8d-6d222283b408-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2526 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00003-a1ea1965-9f50-45fb-bf0d-395525a61776-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2320 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00003-e87cf3bf-2931-449a-972d-3ffdf8023503-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2807 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00004-2c897dc7-3264-44fd-a03e-93c43e0ed76c-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2380 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00004-413c8b29-ad44-469b-9c2c-77ecc5e109c1-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2309 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00004-b0a8a110-8e7a-410d-9aad-7782bbfc4956-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2324 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00004-e93e55cf-cb61-4471-aa04-7cba5d10c14b-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2491 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00005-298bf6a2-d1cd-4b1f-92c7-9d79a3e08ae6-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2370 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00005-47eb267d-25c8-4c6f-a167-3a3b3fa9224f-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2487 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00005-7296a2d9-d430-4a1f-b29b-97f1143980af-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2892 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00005-8e8e5159-b0b7-484f-99e4-12fa7933133e-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2344 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00006-724bcc1b-6313-40ba-a52c-332b71dbe6c0-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2475 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00006-951f19fa-fdfe-47dc-a868-235b7455ef1b-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2475 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00006-9b7bed9b-956d-43ba-8707-4e8b9dc9012d-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2714 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00006-cc77283a-5d13-40f3-8ad1-b55d5d720809-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2663 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00007-0a9cb406-61cf-4a53-9327-36e2e8774b26-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2542 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00007-282d7510-805f-47aa-9bcf-b94f59ebb084-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2546 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00007-51aa82f4-9ef3-430c-a34d-0a1698766185-c000.snappy.parquet
+-rw-r--r--   1 khalil supergroup       2425 2026-12-27 18:19 /user/khalil/dataco/streaming/windowed_parquet/part-00007-f0b7f08d-f1bc-4e1a-adc3-3045061e891e-c000.snappy.parquet

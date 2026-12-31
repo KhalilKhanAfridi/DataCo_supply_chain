@@ -1,0 +1,293 @@
+=== STREAMING STAGE 1: first 10 files ===
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+Deleted /user/khalil/dataco/streaming/input
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+Found 10 items
+-rw-r--r--   1 khalil supergroup     611964 2026-12-27 18:18 /user/khalil/dataco/streaming/input/stream_01.csv
+-rw-r--r--   1 khalil supergroup     616049 2026-12-27 18:18 /user/khalil/dataco/streaming/input/stream_02.csv
+-rw-r--r--   1 khalil supergroup     619197 2026-12-27 18:18 /user/khalil/dataco/streaming/input/stream_03.csv
+-rw-r--r--   1 khalil supergroup     633584 2026-12-27 18:18 /user/khalil/dataco/streaming/input/stream_04.csv
+-rw-r--r--   1 khalil supergroup     632753 2026-12-27 18:18 /user/khalil/dataco/streaming/input/stream_05.csv
+-rw-r--r--   1 khalil supergroup     621822 2026-12-27 18:18 /user/khalil/dataco/streaming/input/stream_06.csv
+-rw-r--r--   1 khalil supergroup     603040 2026-12-27 18:18 /user/khalil/dataco/streaming/input/stream_07.csv
+-rw-r--r--   1 khalil supergroup     601795 2026-12-27 18:18 /user/khalil/dataco/streaming/input/stream_08.csv
+-rw-r--r--   1 khalil supergroup     593434 2026-12-27 18:18 /user/khalil/dataco/streaming/input/stream_09.csv
+-rw-r--r--   1 khalil supergroup     607658 2026-12-27 18:18 /user/khalil/dataco/streaming/input/stream_10.csv
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+18:18:42.112 [Thread-3] WARN  org.apache.spark.sql.execution.streaming.ResolveWriteToStream - spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+[Stage 0:>                                                          (0 + 2) / 5][Stage 0:=======================>                                   (2 + 2) / 5][Stage 0:===============================================>           (4 + 1) / 5][Stage 1:>                                                          (0 + 2) / 8][Stage 1:=======>                                                   (1 + 2) / 8][Stage 1:==============>                                            (2 + 2) / 8][Stage 1:======================>                                    (3 + 2) / 8][Stage 1:=============================>                             (4 + 2) / 8][Stage 1:====================================>                      (5 + 2) / 8][Stage 1:============================================>              (6 + 2) / 8][Stage 1:===================================================>       (7 + 1) / 8]                                                                                [Stage 2:=======================>                                   (2 + 2) / 5][Stage 3:>                                                          (0 + 2) / 8][Stage 3:=======>                                                   (1 + 2) / 8][Stage 3:==============>                                            (2 + 2) / 8][Stage 3:======================>                                    (3 + 2) / 8][Stage 3:=============================>                             (4 + 2) / 8][Stage 3:====================================>                      (5 + 2) / 8][Stage 3:============================================>              (6 + 2) / 8][Stage 3:===================================================>       (7 + 1) / 8]                                                                                [Stage 5:==============>                                            (2 + 2) / 8][Stage 5:======================>                                    (3 + 2) / 8][Stage 5:=============================>                             (4 + 3) / 8][Stage 5:====================================>                      (5 + 2) / 8][Stage 5:============================================>              (6 + 2) / 8][Stage 5:===================================================>       (7 + 1) / 8]                                                                                Append-mode query finished. Last progress:
+{
+  "id": "96d41d08-02bd-4ab0-a0a7-626fb8802f99",
+  "runId": "50fb82bf-05a0-4faf-a186-12d76aaf4ee7",
+  "name": null,
+  "timestamp": "2026-12-27T18:19:02.303Z",
+  "batchId": 2,
+  "numInputRows": 0,
+  "inputRowsPerSecond": 0.0,
+  "processedRowsPerSecond": 0.0,
+  "durationMs": {
+    "addBatch": 3773,
+    "commitOffsets": 70,
+    "getBatch": 0,
+    "latestOffset": 0,
+    "queryPlanning": 59,
+    "triggerExecution": 4383,
+    "walCommit": 472
+  },
+  "eventTime": {
+    "watermark": "2016-06-04T13:06:00.000Z"
+  },
+  "stateOperators": [
+    {
+      "operatorName": "stateStoreSave",
+      "numRowsTotal": 4,
+      "numRowsUpdated": 0,
+      "allUpdatesTimeMs": 13,
+      "numRowsRemoved": 40,
+      "allRemovalsTimeMs": 365,
+      "commitTimeMs": 2603,
+      "memoryUsedBytes": 16200,
+      "numRowsDroppedByWatermark": 0,
+      "numShufflePartitions": 8,
+      "numStateStoreInstances": 8,
+      "customMetrics": {
+        "loadedMapCacheHitCount": 32,
+        "loadedMapCacheMissCount": 0,
+        "stateOnCurrentVersionSizeBytes": 2688
+      }
+    }
+  ],
+  "sources": [
+    {
+      "description": "FileStreamSource[hdfs://localhost:9000/user/khalil/dataco/streaming/input]",
+      "startOffset": {
+        "logOffset": 1
+      },
+      "endOffset": {
+        "logOffset": 1
+      },
+      "latestOffset": null,
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0
+    }
+  ],
+  "sink": {
+    "description": "FileSink[hdfs://localhost:9000/user/khalil/dataco/streaming/windowed_parquet]",
+    "numOutputRows": -1
+  }
+}
+Windowed Parquet rows: 70
+
+=== Windowed streaming output sample ===
++------------------------------------------+---------------+--------------+-----------+---------+------+
+|window                                    |Order Region   |total_quantity|total_sales|late_rate|orders|
++------------------------------------------+---------------+--------------+-----------+---------+------+
+|{2014-12-06 00:00:00, 2015-01-05 00:00:00}|Caribbean      |330           |27354.44   |0.5203   |148   |
+|{2014-12-06 00:00:00, 2015-01-05 00:00:00}|Central America|792           |70528.72   |0.5434   |357   |
+|{2014-12-06 00:00:00, 2015-01-05 00:00:00}|South America  |389           |36828.82   |0.4759   |187   |
+|{2015-01-05 00:00:00, 2015-02-04 00:00:00}|Caribbean      |1847          |155985.92  |0.5558   |806   |
+|{2015-01-05 00:00:00, 2015-02-04 00:00:00}|Central America|5980          |537630.87  |0.5563   |2702  |
+|{2015-01-05 00:00:00, 2015-02-04 00:00:00}|South America  |3587          |322070.27  |0.531    |1631  |
+|{2015-02-04 00:00:00, 2015-03-06 00:00:00}|Caribbean      |2308          |202571.94  |0.5866   |1033  |
+|{2015-02-04 00:00:00, 2015-03-06 00:00:00}|Central America|6024          |533112.81  |0.5392   |2704  |
+|{2015-02-04 00:00:00, 2015-03-06 00:00:00}|South America  |3104          |269112.89  |0.5354   |1414  |
+|{2015-03-06 00:00:00, 2015-04-05 00:00:00}|Caribbean      |1876          |168436.38  |0.5308   |844   |
+|{2015-03-06 00:00:00, 2015-04-05 00:00:00}|Central America|6570          |583236.36  |0.5283   |2955  |
+|{2015-03-06 00:00:00, 2015-04-05 00:00:00}|South America  |3058          |262571.91  |0.5647   |1337  |
+|{2015-04-05 00:00:00, 2015-05-05 00:00:00}|Caribbean      |1652          |145447.97  |0.5161   |744   |
+|{2015-04-05 00:00:00, 2015-05-05 00:00:00}|Central America|6942          |628238.9   |0.5531   |3137  |
+|{2015-04-05 00:00:00, 2015-05-05 00:00:00}|South America  |2699          |236357.57  |0.5655   |1213  |
+|{2015-05-05 00:00:00, 2015-06-04 00:00:00}|Caribbean      |1393          |130705.41  |0.5031   |638   |
+|{2015-05-05 00:00:00, 2015-06-04 00:00:00}|Central America|4670          |401801.81  |0.5671   |2102  |
+|{2015-05-05 00:00:00, 2015-06-04 00:00:00}|Northern Europe|290           |26679.62   |0.4419   |129   |
+|{2015-05-05 00:00:00, 2015-06-04 00:00:00}|South America  |4067          |360195.47  |0.5304   |1823  |
+|{2015-05-05 00:00:00, 2015-06-04 00:00:00}|Southern Europe|354           |29660.07   |0.4631   |149   |
++------------------------------------------+---------------+--------------+-----------+---------+------+
+only showing top 20 rows
+
+Total orders in emitted windows: 87949
+=== STREAMING STAGE 2: remaining 10 files, same checkpoint ===
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+Found 20 items
+-rw-r--r--   1 khalil supergroup     611964 2026-12-27 18:18 /user/khalil/dataco/streaming/input/stream_01.csv
+-rw-r--r--   1 khalil supergroup     616049 2026-12-27 18:18 /user/khalil/dataco/streaming/input/stream_02.csv
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+18:19:32.150 [Thread-3] WARN  org.apache.spark.sql.execution.streaming.ResolveWriteToStream - spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+[Stage 0:>                                                          (0 + 2) / 5][Stage 0:>                                                          (0 + 4) / 5][Stage 0:=======================>                                   (2 + 2) / 5][Stage 0:===============================================>           (4 + 1) / 5]18:19:38.586 [Executor task launch worker for task 0.0 in stage 1.0 (TID 5)] WARN  org.apache.spark.sql.execution.streaming.state.HDFSBackedStateStoreProvider - The state for version 3 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+18:19:38.588 [Executor task launch worker for task 1.0 in stage 1.0 (TID 6)] WARN  org.apache.spark.sql.execution.streaming.state.HDFSBackedStateStoreProvider - The state for version 3 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+[Stage 1:>                                                          (0 + 2) / 8]18:19:39.441 [Executor task launch worker for task 2.0 in stage 1.0 (TID 7)] WARN  org.apache.spark.sql.execution.streaming.state.HDFSBackedStateStoreProvider - The state for version 3 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+[Stage 1:=======>                                                   (1 + 2) / 8]18:19:39.591 [Executor task launch worker for task 3.0 in stage 1.0 (TID 8)] WARN  org.apache.spark.sql.execution.streaming.state.HDFSBackedStateStoreProvider - The state for version 3 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+[Stage 1:==============>                                            (2 + 2) / 8]18:19:40.163 [Executor task launch worker for task 4.0 in stage 1.0 (TID 9)] WARN  org.apache.spark.sql.execution.streaming.state.HDFSBackedStateStoreProvider - The state for version 3 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+[Stage 1:======================>                                    (3 + 2) / 8]18:19:40.543 [Executor task launch worker for task 5.0 in stage 1.0 (TID 10)] WARN  org.apache.spark.sql.execution.streaming.state.HDFSBackedStateStoreProvider - The state for version 3 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+[Stage 1:=============================>                             (4 + 2) / 8]18:19:40.719 [Executor task launch worker for task 6.0 in stage 1.0 (TID 11)] WARN  org.apache.spark.sql.execution.streaming.state.HDFSBackedStateStoreProvider - The state for version 3 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+[Stage 1:====================================>                      (5 + 2) / 8]18:19:41.104 [Executor task launch worker for task 7.0 in stage 1.0 (TID 12)] WARN  org.apache.spark.sql.execution.streaming.state.HDFSBackedStateStoreProvider - The state for version 3 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+[Stage 1:============================================>              (6 + 2) / 8]                                                                                [Stage 2:=======================>                                   (2 + 2) / 5][Stage 2:===================================>                       (3 + 2) / 5][Stage 3:>                                                          (0 + 2) / 8][Stage 3:=======>                                                   (1 + 2) / 8][Stage 3:==============>                                            (2 + 2) / 8][Stage 3:======================>                                    (3 + 2) / 8][Stage 3:=============================>                             (4 + 2) / 8][Stage 3:====================================>                      (5 + 2) / 8][Stage 3:============================================>              (6 + 2) / 8]                                                                                [Stage 5:=======>                                                   (1 + 2) / 8][Stage 5:==============>                                            (2 + 2) / 8][Stage 5:======================>                                    (3 + 2) / 8][Stage 5:=============================>                             (4 + 2) / 8][Stage 5:====================================>                      (5 + 2) / 8][Stage 5:============================================>              (6 + 2) / 8][Stage 5:===================================================>       (7 + 1) / 8]                                                                                [Stage 7:=================================>                         (4 + 2) / 7][Stage 7:==================================================>        (6 + 1) / 7]                                                                                Append-mode query finished. Last progress:
+{
+  "id": "96d41d08-02bd-4ab0-a0a7-626fb8802f99",
+  "runId": "e9a6a930-eb41-48ed-9471-4d7c8c89d0b7",
+  "name": null,
+  "timestamp": "2026-12-27T18:19:49.318Z",
+  "batchId": 5,
+  "numInputRows": 0,
+  "inputRowsPerSecond": 0.0,
+  "processedRowsPerSecond": 0.0,
+  "durationMs": {
+    "addBatch": 3419,
+    "commitOffsets": 70,
+    "getBatch": 1,
+    "latestOffset": 0,
+    "queryPlanning": 46,
+    "triggerExecution": 3617,
+    "walCommit": 73
+  },
+  "eventTime": {
+    "watermark": "2018-01-24T23:38:00.000Z"
+  },
+  "stateOperators": [
+    {
+      "operatorName": "stateStoreSave",
+      "numRowsTotal": 4,
+      "numRowsUpdated": 0,
+      "allUpdatesTimeMs": 13,
+      "numRowsRemoved": 45,
+      "allRemovalsTimeMs": 339,
+      "commitTimeMs": 2196,
+      "memoryUsedBytes": 18720,
+      "numRowsDroppedByWatermark": 0,
+      "numShufflePartitions": 8,
+      "numStateStoreInstances": 8,
+      "customMetrics": {
+        "loadedMapCacheHitCount": 40,
+        "loadedMapCacheMissCount": 8,
+        "stateOnCurrentVersionSizeBytes": 2744
+      }
+    }
+  ],
+  "sources": [
+    {
+      "description": "FileStreamSource[hdfs://localhost:9000/user/khalil/dataco/streaming/input]",
+      "startOffset": {
+        "logOffset": 3
+      },
+      "endOffset": {
+        "logOffset": 3
+      },
+      "latestOffset": null,
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0
+    }
+  ],
+  "sink": {
+    "description": "FileSink[hdfs://localhost:9000/user/khalil/dataco/streaming/windowed_parquet]",
+    "numOutputRows": -1
+  }
+}
+Windowed Parquet rows: 208
+
+=== Windowed streaming output sample ===
+[Stage 10:================>                                         (2 + 2) / 7][Stage 10:=================================>                        (4 + 2) / 7]                                                                                [Stage 11:=================================================>        (6 + 1) / 7]                                                                                +------------------------------------------+---------------+--------------+-----------+---------+------+
+|window                                    |Order Region   |total_quantity|total_sales|late_rate|orders|
++------------------------------------------+---------------+--------------+-----------+---------+------+
+|{2014-12-06 00:00:00, 2015-01-05 00:00:00}|Caribbean      |330           |27354.44   |0.5203   |148   |
+|{2014-12-06 00:00:00, 2015-01-05 00:00:00}|Central America|792           |70528.72   |0.5434   |357   |
+|{2014-12-06 00:00:00, 2015-01-05 00:00:00}|South America  |389           |36828.82   |0.4759   |187   |
+|{2015-01-05 00:00:00, 2015-02-04 00:00:00}|Caribbean      |1847          |155985.92  |0.5558   |806   |
+|{2015-01-05 00:00:00, 2015-02-04 00:00:00}|Central America|5980          |537630.87  |0.5563   |2702  |
+|{2015-01-05 00:00:00, 2015-02-04 00:00:00}|South America  |3587          |322070.27  |0.531    |1631  |
+|{2015-02-04 00:00:00, 2015-03-06 00:00:00}|Caribbean      |2308          |202571.94  |0.5866   |1033  |
+|{2015-02-04 00:00:00, 2015-03-06 00:00:00}|Central America|6024          |533112.81  |0.5392   |2704  |
+|{2015-02-04 00:00:00, 2015-03-06 00:00:00}|South America  |3104          |269112.89  |0.5354   |1414  |
+|{2015-03-06 00:00:00, 2015-04-05 00:00:00}|Caribbean      |1876          |168436.38  |0.5308   |844   |
+|{2015-03-06 00:00:00, 2015-04-05 00:00:00}|Central America|6570          |583236.36  |0.5283   |2955  |
+|{2015-03-06 00:00:00, 2015-04-05 00:00:00}|South America  |3058          |262571.91  |0.5647   |1337  |
+|{2015-04-05 00:00:00, 2015-05-05 00:00:00}|Caribbean      |1652          |145447.97  |0.5161   |744   |
+|{2015-04-05 00:00:00, 2015-05-05 00:00:00}|Central America|6942          |628238.9   |0.5531   |3137  |
+|{2015-04-05 00:00:00, 2015-05-05 00:00:00}|South America  |2699          |236357.57  |0.5655   |1213  |
+|{2015-05-05 00:00:00, 2015-06-04 00:00:00}|Caribbean      |1393          |130705.41  |0.5031   |638   |
+|{2015-05-05 00:00:00, 2015-06-04 00:00:00}|Central America|4670          |401801.81  |0.5671   |2102  |
+|{2015-05-05 00:00:00, 2015-06-04 00:00:00}|Northern Europe|290           |26679.62   |0.4419   |129   |
+|{2015-05-05 00:00:00, 2015-06-04 00:00:00}|South America  |4067          |360195.47  |0.5304   |1823  |
+|{2015-05-05 00:00:00, 2015-06-04 00:00:00}|Southern Europe|354           |29660.07   |0.4631   |149   |
++------------------------------------------+---------------+--------------+-----------+---------+------+
+only showing top 20 rows
+
+Total orders in emitted windows: 179629
+=== STREAMING STAGE 3: restart, no new files (duplicate check) ===
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+18:20:10.264 [Thread-3] WARN  org.apache.spark.sql.execution.streaming.ResolveWriteToStream - spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+[Stage 0:>                                                          (0 + 1) / 1]                                                                                [Stage 1:>                                                          (0 + 2) / 7][Stage 1:================>                                          (2 + 2) / 7][Stage 1:=================================>                         (4 + 2) / 7][Stage 1:==================================================>        (6 + 1) / 7]                                                                                Append-mode query finished. Last progress:
+{
+  "id": "96d41d08-02bd-4ab0-a0a7-626fb8802f99",
+  "runId": "71638f1e-9e03-44ac-9ca3-c56902458769",
+  "name": null,
+  "timestamp": "2026-12-27T18:20:10.806Z",
+  "batchId": 6,
+  "numInputRows": 0,
+  "inputRowsPerSecond": 0.0,
+  "processedRowsPerSecond": 0.0,
+  "durationMs": {
+    "latestOffset": 2,
+    "triggerExecution": 163
+  },
+  "eventTime": {
+    "watermark": "2018-01-24T23:38:00.000Z"
+  },
+  "stateOperators": [],
+  "sources": [
+    {
+      "description": "FileStreamSource[hdfs://localhost:9000/user/khalil/dataco/streaming/input]",
+      "startOffset": {
+        "logOffset": 3
+      },
+      "endOffset": {
+        "logOffset": 3
+      },
+      "latestOffset": null,
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0
+    }
+  ],
+  "sink": {
+    "description": "FileSink[hdfs://localhost:9000/user/khalil/dataco/streaming/windowed_parquet]",
+    "numOutputRows": -1
+  }
+}
+Windowed Parquet rows: 208
+
+=== Windowed streaming output sample ===
+[Stage 4:>                                                          (0 + 2) / 7][Stage 4:================>                                          (2 + 2) / 7][Stage 4:=================================>                         (4 + 2) / 7][Stage 4:==================================================>        (6 + 1) / 7]                                                                                [Stage 5:==================================================>        (6 + 1) / 7]                                                                                +------------------------------------------+---------------+--------------+-----------+---------+------+
+|window                                    |Order Region   |total_quantity|total_sales|late_rate|orders|
++------------------------------------------+---------------+--------------+-----------+---------+------+
+|{2014-12-06 00:00:00, 2015-01-05 00:00:00}|Caribbean      |330           |27354.44   |0.5203   |148   |
+|{2014-12-06 00:00:00, 2015-01-05 00:00:00}|Central America|792           |70528.72   |0.5434   |357   |
+|{2014-12-06 00:00:00, 2015-01-05 00:00:00}|South America  |389           |36828.82   |0.4759   |187   |
+|{2015-01-05 00:00:00, 2015-02-04 00:00:00}|Caribbean      |1847          |155985.92  |0.5558   |806   |
+|{2015-01-05 00:00:00, 2015-02-04 00:00:00}|Central America|5980          |537630.87  |0.5563   |2702  |
+|{2015-01-05 00:00:00, 2015-02-04 00:00:00}|South America  |3587          |322070.27  |0.531    |1631  |
+|{2015-02-04 00:00:00, 2015-03-06 00:00:00}|Caribbean      |2308          |202571.94  |0.5866   |1033  |
+|{2015-02-04 00:00:00, 2015-03-06 00:00:00}|Central America|6024          |533112.81  |0.5392   |2704  |
+|{2015-02-04 00:00:00, 2015-03-06 00:00:00}|South America  |3104          |269112.89  |0.5354   |1414  |
+|{2015-03-06 00:00:00, 2015-04-05 00:00:00}|Caribbean      |1876          |168436.38  |0.5308   |844   |
+|{2015-03-06 00:00:00, 2015-04-05 00:00:00}|Central America|6570          |583236.36  |0.5283   |2955  |
+|{2015-03-06 00:00:00, 2015-04-05 00:00:00}|South America  |3058          |262571.91  |0.5647   |1337  |
+|{2015-04-05 00:00:00, 2015-05-05 00:00:00}|Caribbean      |1652          |145447.97  |0.5161   |744   |
+|{2015-04-05 00:00:00, 2015-05-05 00:00:00}|Central America|6942          |628238.9   |0.5531   |3137  |
+|{2015-04-05 00:00:00, 2015-05-05 00:00:00}|South America  |2699          |236357.57  |0.5655   |1213  |
+|{2015-05-05 00:00:00, 2015-06-04 00:00:00}|Caribbean      |1393          |130705.41  |0.5031   |638   |
+|{2015-05-05 00:00:00, 2015-06-04 00:00:00}|Central America|4670          |401801.81  |0.5671   |2102  |
+|{2015-05-05 00:00:00, 2015-06-04 00:00:00}|Northern Europe|290           |26679.62   |0.4419   |129   |
+|{2015-05-05 00:00:00, 2015-06-04 00:00:00}|South America  |4067          |360195.47  |0.5304   |1823  |
+|{2015-05-05 00:00:00, 2015-06-04 00:00:00}|Southern Europe|354           |29660.07   |0.4631   |149   |
++------------------------------------------+---------------+--------------+-----------+---------+------+
+only showing top 20 rows
+
+Total orders in emitted windows: 179629

@@ -1,0 +1,20 @@
++ hdfs --daemon stop secondarynamenode
++ hdfs --daemon stop datanode
++ hdfs --daemon stop namenode
++ sleep 3
++ hdfs --daemon start namenode
++ sleep 5
++ hdfs --daemon start datanode
++ sleep 5
++ hdfs --daemon start secondarynamenode
++ sleep 3
++ hdfs dfsadmin -safemode wait
+Safe mode is OFF
++ hdfs dfs -ls /user/khalil/dataco/raw/
+Found 2 items
+-rw-r--r--   1 khalil supergroup   95910149 2026-12-27 17:59 /user/khalil/dataco/raw/DataCoSupplyChainDataset.csv
+-rw-r--r--   1 khalil supergroup       3444 2026-12-27 17:57 /user/khalil/dataco/raw/DescriptionDataCoSupplyChain.csv
++ ss -ltnp
++ grep -E ':9000|:9870'
+LISTEN 0      0          127.0.0.1:9870       0.0.0.0:*    users:(("java",pid=8687,fd=322))
+LISTEN 0      0          127.0.0.2:9000       0.0.0.0:*    users:(("java",pid=8687,fd=333))

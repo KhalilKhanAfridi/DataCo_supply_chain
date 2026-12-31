@@ -1,0 +1,27 @@
++ hdfs --daemon stop secondarynamenode
++ hdfs --daemon stop datanode
++ hdfs --daemon stop namenode
++ sleep 3
++ hdfs --daemon start namenode
++ sleep 5
++ hdfs --daemon start datanode
++ sleep 5
++ hdfs --daemon start secondarynamenode
++ sleep 3
++ hdfs dfsadmin -safemode wait
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+Safe mode is OFF
++ jps
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+12066 DataNode
+12183 SecondaryNameNode
+11946 NameNode
+12301 Jps
++ hdfs dfs -ls /user/khalil/dataco/raw/
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+Found 2 items
+-rw-r--r--   1 khalil supergroup   95910149 2026-12-27 17:59 /user/khalil/dataco/raw/DataCoSupplyChainDataset.csv
+-rw-r--r--   1 khalil supergroup       3444 2026-12-27 17:57 /user/khalil/dataco/raw/DescriptionDataCoSupplyChain.csv
++ hdfs dfs -du -h /user/khalil/dataco/raw/DataCoSupplyChainDataset.csv
+Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+91.5 M  91.5 M  /user/khalil/dataco/raw/DataCoSupplyChainDataset.csv

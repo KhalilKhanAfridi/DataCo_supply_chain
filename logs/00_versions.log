@@ -1,0 +1,16 @@
+=== Versions ===
+openjdk version "11.0.33.1" 2026-11-17
+OpenJDK Runtime Environment Temurin-11.0.33.1+1 (build 11.0.33.1+1)
+OpenJDK 64-Bit Server VM Temurin-11.0.33.1+1 (build 11.0.33.1+1, mixed mode)
+Hadoop 3.4.1
+Source code repository https://github.com/apache/hadoop.git -r 4d7825309348956336b8f06a08322b78422849b1
+Python 3.12.3
+PySpark 3.5.7
+26/12/27 17:57:01 WARN Utils: Your hostname, htch-runtime resolves to a loopback address: 127.0.1.1; using 198.19.0.2 instead (on interface host0)
+26/12/27 17:57:01 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Welcome to
+      ____              __
+     / __/__  ___ _____/ /__
+    _\ \/ _ \/ _ `/ __/  '_/
+   /___/ .__/\_,_/_/ /_/\_\   version 3.5.7
+      /_/
